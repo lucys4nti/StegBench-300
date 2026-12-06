@@ -133,6 +133,16 @@ def blind_solve_folder(folder: Path, work_dir: Path):
             if hit_c:
                 return hit_c, total_ms, steps, "carve"
 
+            # If inspect warned of shuffled IDAT chunks, reorder them automatically!
+            if "IDAT zlib stream failed" in out and target.suffix.lower() == ".png":
+                reordered = tmp / "reordered.png"
+                _, _ = try_cmd(["reorder-png", target, "--out", reordered])
+                if reordered.exists():
+                    target = reordered
+                    _, hit_r = try_cmd(["inspect", target])
+                    if hit_r:
+                        return hit_r, total_ms, steps, "reorder-png->inspect"
+
             # If inspect warned of CRC mismatch or failed pixel decode, run repair-png automatically!
             if ("CRC MISMATCH" in out or "Pixel decode warning" in out) and target.suffix.lower() == ".png":
                 fixed = tmp / "repaired.png"
@@ -175,16 +185,14 @@ def blind_solve_folder(folder: Path, work_dir: Path):
                         if hit:
                             return hit, total_ms, steps, f"extract({bits},col={col},lsb={lsb_b})"
 
-            # Realistic common CTF default seed guesses (NO access to manifest seeds!)
-            for common_seed in (0, 42, 1337):
-                for bits in ("b0", "r0"):
-                    _, hit = try_cmd([
-                        "extract", target, "--bits", bits,
-                        "--traversal", "mt19937", "--seed", str(common_seed),
-                        "--xor-bruteforce", "--carve", "--max-bytes", "128",
-                    ])
-                    if hit:
-                        return hit, total_ms, steps, f"blind-guess-seed({common_seed},{bits})"
+            # True multi-core blind MT19937 seed cracker (0..12000 with 1-byte XOR differential scan)
+            for bits in ("b0", "r0"):
+                out_crack, hit_crack = try_cmd([
+                    "crack-seed", target, "--bits", bits,
+                    "--min-seed", "0", "--max-seed", "12000", "--xor", "--prefix-bytes", "64",
+                ])
+                if hit_crack:
+                    return hit_crack, total_ms, steps, f"crack-seed(0..12k,{bits})"
 
             return None, total_ms, steps, "exhausted"
 
