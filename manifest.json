@@ -1,0 +1,2776 @@
+{
+  "total": 200,
+  "challenges": [
+    {
+      "id": 1,
+      "category": "01_lsb_channels",
+      "difficulty": "Easy",
+      "files": [
+        "challenges\\01_lsb_channels\\001_r0\\challenge.png"
+      ],
+      "flag": "flag{sb200_001_r0}",
+      "solver": {
+        "mode": "extract",
+        "bits": "r0",
+        "col_major": false,
+        "lsb_bytes": false,
+        "channel_order": [
+          0
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "category": "01_lsb_channels",
+      "difficulty": "Easy",
+      "files": [
+        "challenges\\01_lsb_channels\\002_g0\\challenge.png"
+      ],
+      "flag": "flag{sb200_002_g0}",
+      "solver": {
+        "mode": "extract",
+        "bits": "g0",
+        "col_major": false,
+        "lsb_bytes": false,
+        "channel_order": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "category": "01_lsb_channels",
+      "difficulty": "Easy",
+      "files": [
+        "challenges\\01_lsb_channels\\003_b0\\challenge.png"
+      ],
+      "flag": "flag{sb200_003_b0}",
+      "solver": {
+        "mode": "extract",
+        "bits": "b0",
+        "col_major": false,
+        "lsb_bytes": false,
+        "channel_order": [
+          2
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "category": "01_lsb_channels",
+      "difficulty": "Easy",
+      "files": [
+        "challenges\\01_lsb_channels\\004_a0\\challenge.png"
+      ],
+      "flag": "flag{sb200_004_a0}",
+      "solver": {
+        "mode": "extract",
+        "bits": "a0",
+        "col_major": false,
+        "lsb_bytes": false,
+        "channel_order": [
+          3
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "category": "01_lsb_channels",
+      "difficulty": "Easy",
+      "files": [
+        "challenges\\01_lsb_channels\\005_rgb0\\challenge.png"
+      ],
+      "flag": "flag{sb200_005_rgb0}",
+      "solver": {
+        "mode": "extract",
+        "bits": "r0,g0,b0",
+        "col_major": false,
+        "lsb_bytes": false,
+        "channel_order": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "category": "01_lsb_channels",
+      "difficulty": "Easy",
+      "files": [
+        "challenges\\01_lsb_channels\\006_bgr0\\challenge.png"
+      ],
+      "flag": "flag{sb200_006_bgr0}",
+      "solver": {
+        "mode": "extract",
+        "bits": "b0,g0,r0",
+        "col_major": false,
+        "lsb_bytes": false,
+        "channel_order": [
+          2,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "category": "01_lsb_channels",
+      "difficulty": "Easy",
+      "files": [
+        "challenges\\01_lsb_channels\\007_rgba0\\challenge.png"
+      ],
+      "flag": "flag{sb200_007_rgba0}",
+      "solver": {
+        "mode": "extract",
+        "bits": "r0,g0,b0,a0",
+        "col_major": false,
+        "lsb_bytes": false,
+        "channel_order": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\01_lsb_channels\\008_r0_col\\challenge.png"
+      ],
+      "flag": "flag{sb200_008_r0_col}",
+      "solver": {
+        "mode": "extract",
+        "bits": "r0",
+        "col_major": true,
+        "lsb_bytes": false,
+        "channel_order": [
+          0
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\01_lsb_channels\\009_rgb0_col\\challenge.png"
+      ],
+      "flag": "flag{sb200_009_rgb0_col}",
+      "solver": {
+        "mode": "extract",
+        "bits": "r0,g0,b0",
+        "col_major": true,
+        "lsb_bytes": false,
+        "channel_order": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\01_lsb_channels\\010_r1\\challenge.png"
+      ],
+      "flag": "flag{sb200_010_r1}",
+      "solver": {
+        "mode": "extract",
+        "bits": "r1",
+        "col_major": false,
+        "lsb_bytes": false,
+        "channel_order": [
+          0
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\01_lsb_channels\\011_g1\\challenge.png"
+      ],
+      "flag": "flag{sb200_011_g1}",
+      "solver": {
+        "mode": "extract",
+        "bits": "g1",
+        "col_major": false,
+        "lsb_bytes": false,
+        "channel_order": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\01_lsb_channels\\012_b2\\challenge.png"
+      ],
+      "flag": "flag{sb200_012_b2}",
+      "solver": {
+        "mode": "extract",
+        "bits": "b2",
+        "col_major": false,
+        "lsb_bytes": false,
+        "channel_order": [
+          2
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\01_lsb_channels\\013_a1\\challenge.png"
+      ],
+      "flag": "flag{sb200_013_a1}",
+      "solver": {
+        "mode": "extract",
+        "bits": "a1",
+        "col_major": false,
+        "lsb_bytes": false,
+        "channel_order": [
+          3
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\01_lsb_channels\\014_g0_lsbbytes\\challenge.png"
+      ],
+      "flag": "flag{sb200_014_g0_lsbbytes}",
+      "solver": {
+        "mode": "extract",
+        "bits": "g0",
+        "col_major": false,
+        "lsb_bytes": true,
+        "channel_order": [
+          1
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\01_lsb_channels\\015_b0_lsbbytes\\challenge.png"
+      ],
+      "flag": "flag{sb200_015_b0_lsbbytes}",
+      "solver": {
+        "mode": "extract",
+        "bits": "b0",
+        "col_major": false,
+        "lsb_bytes": true,
+        "channel_order": [
+          2
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\01_lsb_channels\\016_rgb0_lsbbytes\\challenge.png"
+      ],
+      "flag": "flag{sb200_016_rgb0_lsbbytes}",
+      "solver": {
+        "mode": "extract",
+        "bits": "r0,g0,b0",
+        "col_major": false,
+        "lsb_bytes": true,
+        "channel_order": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\01_lsb_channels\\017_r2_col\\challenge.png"
+      ],
+      "flag": "flag{sb200_017_r2_col}",
+      "solver": {
+        "mode": "extract",
+        "bits": "r2",
+        "col_major": true,
+        "lsb_bytes": false,
+        "channel_order": [
+          0
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\01_lsb_channels\\018_a0_col\\challenge.png"
+      ],
+      "flag": "flag{sb200_018_a0_col}",
+      "solver": {
+        "mode": "extract",
+        "bits": "a0",
+        "col_major": true,
+        "lsb_bytes": false,
+        "channel_order": [
+          3
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\01_lsb_channels\\019_r3\\challenge.png"
+      ],
+      "flag": "flag{sb200_019_r3}",
+      "solver": {
+        "mode": "extract",
+        "bits": "r3",
+        "col_major": false,
+        "lsb_bytes": false,
+        "channel_order": [
+          0
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\01_lsb_channels\\020_b1_col\\challenge.png"
+      ],
+      "flag": "flag{sb200_020_b1_col}",
+      "solver": {
+        "mode": "extract",
+        "bits": "b1",
+        "col_major": true,
+        "lsb_bytes": false,
+        "channel_order": [
+          2
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "category": "02_trailing_eof",
+      "difficulty": "Easy",
+      "files": [
+        "challenges\\02_trailing_eof\\021_eof_png_01\\challenge.png"
+      ],
+      "flag": "flag{sb200_021_eof_png}",
+      "solver": {
+        "mode": "carve_or_inspect"
+      }
+    },
+    {
+      "id": 22,
+      "category": "02_trailing_eof",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\02_trailing_eof\\022_eof_png_02\\challenge.png"
+      ],
+      "flag": "flag{sb200_022_eof_png}",
+      "solver": {
+        "mode": "carve_or_inspect"
+      }
+    },
+    {
+      "id": 23,
+      "category": "02_trailing_eof",
+      "difficulty": "Easy",
+      "files": [
+        "challenges\\02_trailing_eof\\023_eof_jpg_03\\challenge.jpg"
+      ],
+      "flag": "flag{sb200_023_eof_jpg}",
+      "solver": {
+        "mode": "carve_or_inspect"
+      }
+    },
+    {
+      "id": 24,
+      "category": "02_trailing_eof",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\02_trailing_eof\\024_eof_png_04\\challenge.png"
+      ],
+      "flag": "flag{sb200_024_eof_png}",
+      "solver": {
+        "mode": "carve_or_inspect"
+      }
+    },
+    {
+      "id": 25,
+      "category": "02_trailing_eof",
+      "difficulty": "Easy",
+      "files": [
+        "challenges\\02_trailing_eof\\025_eof_png_05\\challenge.png"
+      ],
+      "flag": "flag{sb200_025_eof_png}",
+      "solver": {
+        "mode": "carve_or_inspect"
+      }
+    },
+    {
+      "id": 26,
+      "category": "02_trailing_eof",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\02_trailing_eof\\026_eof_jpg_06\\challenge.jpg"
+      ],
+      "flag": "flag{sb200_026_eof_jpg}",
+      "solver": {
+        "mode": "carve_or_inspect"
+      }
+    },
+    {
+      "id": 27,
+      "category": "02_trailing_eof",
+      "difficulty": "Easy",
+      "files": [
+        "challenges\\02_trailing_eof\\027_eof_png_07\\challenge.png"
+      ],
+      "flag": "flag{sb200_027_eof_png}",
+      "solver": {
+        "mode": "carve_or_inspect"
+      }
+    },
+    {
+      "id": 28,
+      "category": "02_trailing_eof",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\02_trailing_eof\\028_eof_png_08\\challenge.png"
+      ],
+      "flag": "flag{sb200_028_eof_png}",
+      "solver": {
+        "mode": "carve_or_inspect"
+      }
+    },
+    {
+      "id": 29,
+      "category": "02_trailing_eof",
+      "difficulty": "Easy",
+      "files": [
+        "challenges\\02_trailing_eof\\029_eof_jpg_09\\challenge.jpg"
+      ],
+      "flag": "flag{sb200_029_eof_jpg}",
+      "solver": {
+        "mode": "carve_or_inspect"
+      }
+    },
+    {
+      "id": 30,
+      "category": "02_trailing_eof",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\02_trailing_eof\\030_eof_png_10\\challenge.png"
+      ],
+      "flag": "flag{sb200_030_eof_png}",
+      "solver": {
+        "mode": "carve_or_inspect"
+      }
+    },
+    {
+      "id": 31,
+      "category": "02_trailing_eof",
+      "difficulty": "Easy",
+      "files": [
+        "challenges\\02_trailing_eof\\031_eof_png_11\\challenge.png"
+      ],
+      "flag": "flag{sb200_031_eof_png}",
+      "solver": {
+        "mode": "carve_or_inspect"
+      }
+    },
+    {
+      "id": 32,
+      "category": "02_trailing_eof",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\02_trailing_eof\\032_eof_jpg_12\\challenge.jpg"
+      ],
+      "flag": "flag{sb200_032_eof_jpg}",
+      "solver": {
+        "mode": "carve_or_inspect"
+      }
+    },
+    {
+      "id": 33,
+      "category": "02_trailing_eof",
+      "difficulty": "Easy",
+      "files": [
+        "challenges\\02_trailing_eof\\033_eof_png_13\\challenge.png"
+      ],
+      "flag": "flag{sb200_033_eof_png}",
+      "solver": {
+        "mode": "carve_or_inspect"
+      }
+    },
+    {
+      "id": 34,
+      "category": "02_trailing_eof",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\02_trailing_eof\\034_eof_png_14\\challenge.png"
+      ],
+      "flag": "flag{sb200_034_eof_png}",
+      "solver": {
+        "mode": "carve_or_inspect"
+      }
+    },
+    {
+      "id": 35,
+      "category": "02_trailing_eof",
+      "difficulty": "Easy",
+      "files": [
+        "challenges\\02_trailing_eof\\035_eof_jpg_15\\challenge.jpg"
+      ],
+      "flag": "flag{sb200_035_eof_jpg}",
+      "solver": {
+        "mode": "carve_or_inspect"
+      }
+    },
+    {
+      "id": 36,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\03_png_chunks_idat\\036_ztxt_01\\challenge.png"
+      ],
+      "flag": "flag{sb200_036_ztxt_01}",
+      "solver": {
+        "mode": "png_chunks"
+      }
+    },
+    {
+      "id": 37,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\03_png_chunks_idat\\037_custom_chunk_02\\challenge.png"
+      ],
+      "flag": "flag{sb200_037_custom_chunk_02}",
+      "solver": {
+        "mode": "png_chunks"
+      }
+    },
+    {
+      "id": 38,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\03_png_chunks_idat\\038_idat_slack_03\\challenge.png"
+      ],
+      "flag": "flag{sb200_038_idat_slack_03}",
+      "solver": {
+        "mode": "png_chunks"
+      }
+    },
+    {
+      "id": 39,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\03_png_chunks_idat\\039_idat_slack_xor_04\\challenge.png"
+      ],
+      "flag": "flag{sb200_039_idat_slack_xor_04}",
+      "solver": {
+        "mode": "idat_slack_xor"
+      }
+    },
+    {
+      "id": 40,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\03_png_chunks_idat\\040_ztxt_05\\challenge.png"
+      ],
+      "flag": "flag{sb200_040_ztxt_05}",
+      "solver": {
+        "mode": "png_chunks"
+      }
+    },
+    {
+      "id": 41,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\03_png_chunks_idat\\041_custom_chunk_06\\challenge.png"
+      ],
+      "flag": "flag{sb200_041_custom_chunk_06}",
+      "solver": {
+        "mode": "png_chunks"
+      }
+    },
+    {
+      "id": 42,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\03_png_chunks_idat\\042_idat_slack_07\\challenge.png"
+      ],
+      "flag": "flag{sb200_042_idat_slack_07}",
+      "solver": {
+        "mode": "png_chunks"
+      }
+    },
+    {
+      "id": 43,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\03_png_chunks_idat\\043_idat_slack_xor_08\\challenge.png"
+      ],
+      "flag": "flag{sb200_043_idat_slack_xor_08}",
+      "solver": {
+        "mode": "idat_slack_xor"
+      }
+    },
+    {
+      "id": 44,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\03_png_chunks_idat\\044_ztxt_09\\challenge.png"
+      ],
+      "flag": "flag{sb200_044_ztxt_09}",
+      "solver": {
+        "mode": "png_chunks"
+      }
+    },
+    {
+      "id": 45,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\03_png_chunks_idat\\045_custom_chunk_10\\challenge.png"
+      ],
+      "flag": "flag{sb200_045_custom_chunk_10}",
+      "solver": {
+        "mode": "png_chunks"
+      }
+    },
+    {
+      "id": 46,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\03_png_chunks_idat\\046_idat_slack_11\\challenge.png"
+      ],
+      "flag": "flag{sb200_046_idat_slack_11}",
+      "solver": {
+        "mode": "png_chunks"
+      }
+    },
+    {
+      "id": 47,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\03_png_chunks_idat\\047_idat_slack_xor_12\\challenge.png"
+      ],
+      "flag": "flag{sb200_047_idat_slack_xor_12}",
+      "solver": {
+        "mode": "idat_slack_xor"
+      }
+    },
+    {
+      "id": 48,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\03_png_chunks_idat\\048_ztxt_13\\challenge.png"
+      ],
+      "flag": "flag{sb200_048_ztxt_13}",
+      "solver": {
+        "mode": "png_chunks"
+      }
+    },
+    {
+      "id": 49,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\03_png_chunks_idat\\049_custom_chunk_14\\challenge.png"
+      ],
+      "flag": "flag{sb200_049_custom_chunk_14}",
+      "solver": {
+        "mode": "png_chunks"
+      }
+    },
+    {
+      "id": 50,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\03_png_chunks_idat\\050_idat_slack_15\\challenge.png"
+      ],
+      "flag": "flag{sb200_050_idat_slack_15}",
+      "solver": {
+        "mode": "png_chunks"
+      }
+    },
+    {
+      "id": 51,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\03_png_chunks_idat\\051_idat_slack_xor_16\\challenge.png"
+      ],
+      "flag": "flag{sb200_051_idat_slack_xor_16}",
+      "solver": {
+        "mode": "idat_slack_xor"
+      }
+    },
+    {
+      "id": 52,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\03_png_chunks_idat\\052_ztxt_17\\challenge.png"
+      ],
+      "flag": "flag{sb200_052_ztxt_17}",
+      "solver": {
+        "mode": "png_chunks"
+      }
+    },
+    {
+      "id": 53,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\03_png_chunks_idat\\053_custom_chunk_18\\challenge.png"
+      ],
+      "flag": "flag{sb200_053_custom_chunk_18}",
+      "solver": {
+        "mode": "png_chunks"
+      }
+    },
+    {
+      "id": 54,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\03_png_chunks_idat\\054_idat_slack_19\\challenge.png"
+      ],
+      "flag": "flag{sb200_054_idat_slack_19}",
+      "solver": {
+        "mode": "png_chunks"
+      }
+    },
+    {
+      "id": 55,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\03_png_chunks_idat\\055_idat_slack_xor_20\\challenge.png"
+      ],
+      "flag": "flag{sb200_055_idat_slack_xor_20}",
+      "solver": {
+        "mode": "idat_slack_xor"
+      }
+    },
+    {
+      "id": 56,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\04_png_ihdr_crc\\056_bad_height_01\\broken.png"
+      ],
+      "flag": "flag{sb200_056_bad_height_01}",
+      "solver": {
+        "mode": "repair_png_then_bottom_lsb",
+        "expected_w": 48,
+        "expected_h": 48
+      }
+    },
+    {
+      "id": 57,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\04_png_ihdr_crc\\057_bad_width_02\\broken.png"
+      ],
+      "flag": "flag{sb200_057_bad_width_02}",
+      "solver": {
+        "mode": "repair_png_then_bottom_lsb",
+        "expected_w": 56,
+        "expected_h": 72
+      }
+    },
+    {
+      "id": 58,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\04_png_ihdr_crc\\058_bad_wh_03\\broken.png"
+      ],
+      "flag": "flag{sb200_058_bad_wh_03}",
+      "solver": {
+        "mode": "repair_png_then_bottom_lsb",
+        "expected_w": 64,
+        "expected_h": 96
+      }
+    },
+    {
+      "id": 59,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\04_png_ihdr_crc\\059_bad_height_04\\broken.png"
+      ],
+      "flag": "flag{sb200_059_bad_height_04}",
+      "solver": {
+        "mode": "repair_png_then_bottom_lsb",
+        "expected_w": 72,
+        "expected_h": 64
+      }
+    },
+    {
+      "id": 60,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\04_png_ihdr_crc\\060_bad_width_05\\broken.png"
+      ],
+      "flag": "flag{sb200_060_bad_width_05}",
+      "solver": {
+        "mode": "repair_png_then_bottom_lsb",
+        "expected_w": 80,
+        "expected_h": 88
+      }
+    },
+    {
+      "id": 61,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\04_png_ihdr_crc\\061_bad_wh_06\\broken.png"
+      ],
+      "flag": "flag{sb200_061_bad_wh_06}",
+      "solver": {
+        "mode": "repair_png_then_bottom_lsb",
+        "expected_w": 48,
+        "expected_h": 56
+      }
+    },
+    {
+      "id": 62,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\04_png_ihdr_crc\\062_bad_height_07\\broken.png"
+      ],
+      "flag": "flag{sb200_062_bad_height_07}",
+      "solver": {
+        "mode": "repair_png_then_bottom_lsb",
+        "expected_w": 56,
+        "expected_h": 80
+      }
+    },
+    {
+      "id": 63,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\04_png_ihdr_crc\\063_bad_width_08\\broken.png"
+      ],
+      "flag": "flag{sb200_063_bad_width_08}",
+      "solver": {
+        "mode": "repair_png_then_bottom_lsb",
+        "expected_w": 64,
+        "expected_h": 48
+      }
+    },
+    {
+      "id": 64,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\04_png_ihdr_crc\\064_bad_wh_09\\broken.png"
+      ],
+      "flag": "flag{sb200_064_bad_wh_09}",
+      "solver": {
+        "mode": "repair_png_then_bottom_lsb",
+        "expected_w": 72,
+        "expected_h": 72
+      }
+    },
+    {
+      "id": 65,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\04_png_ihdr_crc\\065_bad_height_10\\broken.png"
+      ],
+      "flag": "flag{sb200_065_bad_height_10}",
+      "solver": {
+        "mode": "repair_png_then_bottom_lsb",
+        "expected_w": 80,
+        "expected_h": 96
+      }
+    },
+    {
+      "id": 66,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\04_png_ihdr_crc\\066_bad_width_11\\broken.png"
+      ],
+      "flag": "flag{sb200_066_bad_width_11}",
+      "solver": {
+        "mode": "repair_png_then_bottom_lsb",
+        "expected_w": 48,
+        "expected_h": 64
+      }
+    },
+    {
+      "id": 67,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\04_png_ihdr_crc\\067_bad_wh_12\\broken.png"
+      ],
+      "flag": "flag{sb200_067_bad_wh_12}",
+      "solver": {
+        "mode": "repair_png_then_bottom_lsb",
+        "expected_w": 56,
+        "expected_h": 88
+      }
+    },
+    {
+      "id": 68,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\04_png_ihdr_crc\\068_bad_height_13\\broken.png"
+      ],
+      "flag": "flag{sb200_068_bad_height_13}",
+      "solver": {
+        "mode": "repair_png_then_bottom_lsb",
+        "expected_w": 64,
+        "expected_h": 56
+      }
+    },
+    {
+      "id": 69,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\04_png_ihdr_crc\\069_bad_width_14\\broken.png"
+      ],
+      "flag": "flag{sb200_069_bad_width_14}",
+      "solver": {
+        "mode": "repair_png_then_bottom_lsb",
+        "expected_w": 72,
+        "expected_h": 80
+      }
+    },
+    {
+      "id": 70,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\04_png_ihdr_crc\\070_bad_wh_15\\broken.png"
+      ],
+      "flag": "flag{sb200_070_bad_wh_15}",
+      "solver": {
+        "mode": "repair_png_then_bottom_lsb",
+        "expected_w": 80,
+        "expected_h": 48
+      }
+    },
+    {
+      "id": 71,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\04_png_ihdr_crc\\071_bad_height_16\\broken.png"
+      ],
+      "flag": "flag{sb200_071_bad_height_16}",
+      "solver": {
+        "mode": "repair_png_then_bottom_lsb",
+        "expected_w": 48,
+        "expected_h": 72
+      }
+    },
+    {
+      "id": 72,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\04_png_ihdr_crc\\072_bad_width_17\\broken.png"
+      ],
+      "flag": "flag{sb200_072_bad_width_17}",
+      "solver": {
+        "mode": "repair_png_then_bottom_lsb",
+        "expected_w": 56,
+        "expected_h": 96
+      }
+    },
+    {
+      "id": 73,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\04_png_ihdr_crc\\073_bad_wh_18\\broken.png"
+      ],
+      "flag": "flag{sb200_073_bad_wh_18}",
+      "solver": {
+        "mode": "repair_png_then_bottom_lsb",
+        "expected_w": 64,
+        "expected_h": 64
+      }
+    },
+    {
+      "id": 74,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\04_png_ihdr_crc\\074_bad_height_19\\broken.png"
+      ],
+      "flag": "flag{sb200_074_bad_height_19}",
+      "solver": {
+        "mode": "repair_png_then_bottom_lsb",
+        "expected_w": 72,
+        "expected_h": 88
+      }
+    },
+    {
+      "id": 75,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\04_png_ihdr_crc\\075_bad_width_20\\broken.png"
+      ],
+      "flag": "flag{sb200_075_bad_width_20}",
+      "solver": {
+        "mode": "repair_png_then_bottom_lsb",
+        "expected_w": 80,
+        "expected_h": 56
+      }
+    },
+    {
+      "id": 76,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\05_png_filter_plte\\076_filter_bytes_01\\challenge.png"
+      ],
+      "flag": "flag{sb200_076_filter_bytes_01}",
+      "solver": {
+        "mode": "filter_or_plte"
+      }
+    },
+    {
+      "id": 77,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\05_png_filter_plte\\077_plte_lsb_02\\challenge.png"
+      ],
+      "flag": "flag{sb200_077_plte_lsb_02}",
+      "solver": {
+        "mode": "filter_or_plte"
+      }
+    },
+    {
+      "id": 78,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\05_png_filter_plte\\078_filter_bytes_03\\challenge.png"
+      ],
+      "flag": "flag{sb200_078_filter_bytes_03}",
+      "solver": {
+        "mode": "filter_or_plte"
+      }
+    },
+    {
+      "id": 79,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\05_png_filter_plte\\079_plte_lsb_04\\challenge.png"
+      ],
+      "flag": "flag{sb200_079_plte_lsb_04}",
+      "solver": {
+        "mode": "filter_or_plte"
+      }
+    },
+    {
+      "id": 80,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\05_png_filter_plte\\080_filter_bytes_05\\challenge.png"
+      ],
+      "flag": "flag{sb200_080_filter_bytes_05}",
+      "solver": {
+        "mode": "filter_or_plte"
+      }
+    },
+    {
+      "id": 81,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\05_png_filter_plte\\081_plte_lsb_06\\challenge.png"
+      ],
+      "flag": "flag{sb200_081_plte_lsb_06}",
+      "solver": {
+        "mode": "filter_or_plte"
+      }
+    },
+    {
+      "id": 82,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\05_png_filter_plte\\082_filter_bytes_07\\challenge.png"
+      ],
+      "flag": "flag{sb200_082_filter_bytes_07}",
+      "solver": {
+        "mode": "filter_or_plte"
+      }
+    },
+    {
+      "id": 83,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\05_png_filter_plte\\083_plte_lsb_08\\challenge.png"
+      ],
+      "flag": "flag{sb200_083_plte_lsb_08}",
+      "solver": {
+        "mode": "filter_or_plte"
+      }
+    },
+    {
+      "id": 84,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\05_png_filter_plte\\084_filter_bytes_09\\challenge.png"
+      ],
+      "flag": "flag{sb200_084_filter_bytes_09}",
+      "solver": {
+        "mode": "filter_or_plte"
+      }
+    },
+    {
+      "id": 85,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\05_png_filter_plte\\085_plte_lsb_10\\challenge.png"
+      ],
+      "flag": "flag{sb200_085_plte_lsb_10}",
+      "solver": {
+        "mode": "filter_or_plte"
+      }
+    },
+    {
+      "id": 86,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\05_png_filter_plte\\086_filter_bytes_11\\challenge.png"
+      ],
+      "flag": "flag{sb200_086_filter_bytes_11}",
+      "solver": {
+        "mode": "filter_or_plte"
+      }
+    },
+    {
+      "id": 87,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\05_png_filter_plte\\087_plte_lsb_12\\challenge.png"
+      ],
+      "flag": "flag{sb200_087_plte_lsb_12}",
+      "solver": {
+        "mode": "filter_or_plte"
+      }
+    },
+    {
+      "id": 88,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\05_png_filter_plte\\088_filter_bytes_13\\challenge.png"
+      ],
+      "flag": "flag{sb200_088_filter_bytes_13}",
+      "solver": {
+        "mode": "filter_or_plte"
+      }
+    },
+    {
+      "id": 89,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\05_png_filter_plte\\089_plte_lsb_14\\challenge.png"
+      ],
+      "flag": "flag{sb200_089_plte_lsb_14}",
+      "solver": {
+        "mode": "filter_or_plte"
+      }
+    },
+    {
+      "id": 90,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\05_png_filter_plte\\090_filter_bytes_15\\challenge.png"
+      ],
+      "flag": "flag{sb200_090_filter_bytes_15}",
+      "solver": {
+        "mode": "filter_or_plte"
+      }
+    },
+    {
+      "id": 91,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\06_non_linear_traversals\\091_hilbert_01\\challenge.png"
+      ],
+      "flag": "flag{sb200_091_hilbert}",
+      "solver": {
+        "mode": "traversal",
+        "traversal": "hilbert"
+      }
+    },
+    {
+      "id": 92,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\06_non_linear_traversals\\092_spiral_02\\challenge.png"
+      ],
+      "flag": "flag{sb200_092_spiral}",
+      "solver": {
+        "mode": "traversal",
+        "traversal": "spiral"
+      }
+    },
+    {
+      "id": 93,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\06_non_linear_traversals\\093_zigzag_03\\challenge.png"
+      ],
+      "flag": "flag{sb200_093_zigzag}",
+      "solver": {
+        "mode": "traversal",
+        "traversal": "zigzag"
+      }
+    },
+    {
+      "id": 94,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\06_non_linear_traversals\\094_rgb_parity_04\\challenge.png"
+      ],
+      "flag": "flag{sb200_094_rgb_parity}",
+      "solver": {
+        "mode": "traversal",
+        "traversal": "rgb_parity"
+      }
+    },
+    {
+      "id": 95,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\06_non_linear_traversals\\095_hilbert_05\\challenge.png"
+      ],
+      "flag": "flag{sb200_095_hilbert}",
+      "solver": {
+        "mode": "traversal",
+        "traversal": "hilbert"
+      }
+    },
+    {
+      "id": 96,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\06_non_linear_traversals\\096_spiral_06\\challenge.png"
+      ],
+      "flag": "flag{sb200_096_spiral}",
+      "solver": {
+        "mode": "traversal",
+        "traversal": "spiral"
+      }
+    },
+    {
+      "id": 97,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\06_non_linear_traversals\\097_zigzag_07\\challenge.png"
+      ],
+      "flag": "flag{sb200_097_zigzag}",
+      "solver": {
+        "mode": "traversal",
+        "traversal": "zigzag"
+      }
+    },
+    {
+      "id": 98,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\06_non_linear_traversals\\098_rgb_parity_08\\challenge.png"
+      ],
+      "flag": "flag{sb200_098_rgb_parity}",
+      "solver": {
+        "mode": "traversal",
+        "traversal": "rgb_parity"
+      }
+    },
+    {
+      "id": 99,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\06_non_linear_traversals\\099_hilbert_09\\challenge.png"
+      ],
+      "flag": "flag{sb200_099_hilbert}",
+      "solver": {
+        "mode": "traversal",
+        "traversal": "hilbert"
+      }
+    },
+    {
+      "id": 100,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\06_non_linear_traversals\\100_spiral_10\\challenge.png"
+      ],
+      "flag": "flag{sb200_100_spiral}",
+      "solver": {
+        "mode": "traversal",
+        "traversal": "spiral"
+      }
+    },
+    {
+      "id": 101,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\06_non_linear_traversals\\101_zigzag_11\\challenge.png"
+      ],
+      "flag": "flag{sb200_101_zigzag}",
+      "solver": {
+        "mode": "traversal",
+        "traversal": "zigzag"
+      }
+    },
+    {
+      "id": 102,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\06_non_linear_traversals\\102_rgb_parity_12\\challenge.png"
+      ],
+      "flag": "flag{sb200_102_rgb_parity}",
+      "solver": {
+        "mode": "traversal",
+        "traversal": "rgb_parity"
+      }
+    },
+    {
+      "id": 103,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\06_non_linear_traversals\\103_hilbert_13\\challenge.png"
+      ],
+      "flag": "flag{sb200_103_hilbert}",
+      "solver": {
+        "mode": "traversal",
+        "traversal": "hilbert"
+      }
+    },
+    {
+      "id": 104,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\06_non_linear_traversals\\104_spiral_14\\challenge.png"
+      ],
+      "flag": "flag{sb200_104_spiral}",
+      "solver": {
+        "mode": "traversal",
+        "traversal": "spiral"
+      }
+    },
+    {
+      "id": 105,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\06_non_linear_traversals\\105_zigzag_15\\challenge.png"
+      ],
+      "flag": "flag{sb200_105_zigzag}",
+      "solver": {
+        "mode": "traversal",
+        "traversal": "zigzag"
+      }
+    },
+    {
+      "id": 106,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\06_non_linear_traversals\\106_rgb_parity_16\\challenge.png"
+      ],
+      "flag": "flag{sb200_106_rgb_parity}",
+      "solver": {
+        "mode": "traversal",
+        "traversal": "rgb_parity"
+      }
+    },
+    {
+      "id": 107,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\06_non_linear_traversals\\107_hilbert_17\\challenge.png"
+      ],
+      "flag": "flag{sb200_107_hilbert}",
+      "solver": {
+        "mode": "traversal",
+        "traversal": "hilbert"
+      }
+    },
+    {
+      "id": 108,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\06_non_linear_traversals\\108_spiral_18\\challenge.png"
+      ],
+      "flag": "flag{sb200_108_spiral}",
+      "solver": {
+        "mode": "traversal",
+        "traversal": "spiral"
+      }
+    },
+    {
+      "id": 109,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\06_non_linear_traversals\\109_zigzag_19\\challenge.png"
+      ],
+      "flag": "flag{sb200_109_zigzag}",
+      "solver": {
+        "mode": "traversal",
+        "traversal": "zigzag"
+      }
+    },
+    {
+      "id": 110,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\06_non_linear_traversals\\110_rgb_parity_20\\challenge.png"
+      ],
+      "flag": "flag{sb200_110_rgb_parity}",
+      "solver": {
+        "mode": "traversal",
+        "traversal": "rgb_parity"
+      }
+    },
+    {
+      "id": 111,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\07_prng_mt19937_xor\\111_mt19937_s1337_x00\\challenge.png"
+      ],
+      "flag": "flag{sb200_111_mt_1337}",
+      "solver": {
+        "mode": "mt19937",
+        "seed": 1337,
+        "bits": "b0",
+        "xor_key": 0
+      }
+    },
+    {
+      "id": 112,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\07_prng_mt19937_xor\\112_mt19937_s1650_x00\\challenge.png"
+      ],
+      "flag": "flag{sb200_112_mt_1650}",
+      "solver": {
+        "mode": "mt19937",
+        "seed": 1650,
+        "bits": "b0",
+        "xor_key": 0
+      }
+    },
+    {
+      "id": 113,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\07_prng_mt19937_xor\\113_mt19937_s1963_x00\\challenge.png"
+      ],
+      "flag": "flag{sb200_113_mt_1963}",
+      "solver": {
+        "mode": "mt19937",
+        "seed": 1963,
+        "bits": "b0",
+        "xor_key": 0
+      }
+    },
+    {
+      "id": 114,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\07_prng_mt19937_xor\\114_mt19937_s2276_x00\\challenge.png"
+      ],
+      "flag": "flag{sb200_114_mt_2276}",
+      "solver": {
+        "mode": "mt19937",
+        "seed": 2276,
+        "bits": "b0",
+        "xor_key": 0
+      }
+    },
+    {
+      "id": 115,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\07_prng_mt19937_xor\\115_mt19937_s2589_x00\\challenge.png"
+      ],
+      "flag": "flag{sb200_115_mt_2589}",
+      "solver": {
+        "mode": "mt19937",
+        "seed": 2589,
+        "bits": "b0",
+        "xor_key": 0
+      }
+    },
+    {
+      "id": 116,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\07_prng_mt19937_xor\\116_mt19937_s2902_x00\\challenge.png"
+      ],
+      "flag": "flag{sb200_116_mt_2902}",
+      "solver": {
+        "mode": "mt19937",
+        "seed": 2902,
+        "bits": "b0",
+        "xor_key": 0
+      }
+    },
+    {
+      "id": 117,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\07_prng_mt19937_xor\\117_mt19937_s3215_x00\\challenge.png"
+      ],
+      "flag": "flag{sb200_117_mt_3215}",
+      "solver": {
+        "mode": "mt19937",
+        "seed": 3215,
+        "bits": "b0",
+        "xor_key": 0
+      }
+    },
+    {
+      "id": 118,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\07_prng_mt19937_xor\\118_mt19937_s3528_x00\\challenge.png"
+      ],
+      "flag": "flag{sb200_118_mt_3528}",
+      "solver": {
+        "mode": "mt19937",
+        "seed": 3528,
+        "bits": "b0",
+        "xor_key": 0
+      }
+    },
+    {
+      "id": 119,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\07_prng_mt19937_xor\\119_mt19937_s3841_x4d\\challenge.png"
+      ],
+      "flag": "flag{sb200_119_mt_3841}",
+      "solver": {
+        "mode": "mt19937",
+        "seed": 3841,
+        "bits": "b0",
+        "xor_key": 77
+      }
+    },
+    {
+      "id": 120,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\07_prng_mt19937_xor\\120_mt19937_s4154_x54\\challenge.png"
+      ],
+      "flag": "flag{sb200_120_mt_4154}",
+      "solver": {
+        "mode": "mt19937",
+        "seed": 4154,
+        "bits": "b0",
+        "xor_key": 84
+      }
+    },
+    {
+      "id": 121,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\07_prng_mt19937_xor\\121_mt19937_s4467_x5b\\challenge.png"
+      ],
+      "flag": "flag{sb200_121_mt_4467}",
+      "solver": {
+        "mode": "mt19937",
+        "seed": 4467,
+        "bits": "b0",
+        "xor_key": 91
+      }
+    },
+    {
+      "id": 122,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\07_prng_mt19937_xor\\122_mt19937_s4780_x62\\challenge.png"
+      ],
+      "flag": "flag{sb200_122_mt_4780}",
+      "solver": {
+        "mode": "mt19937",
+        "seed": 4780,
+        "bits": "b0",
+        "xor_key": 98
+      }
+    },
+    {
+      "id": 123,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\07_prng_mt19937_xor\\123_mt19937_s5093_x69\\challenge.png"
+      ],
+      "flag": "flag{sb200_123_mt_5093}",
+      "solver": {
+        "mode": "mt19937",
+        "seed": 5093,
+        "bits": "b0",
+        "xor_key": 105
+      }
+    },
+    {
+      "id": 124,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\07_prng_mt19937_xor\\124_mt19937_s5406_x70\\challenge.png"
+      ],
+      "flag": "flag{sb200_124_mt_5406}",
+      "solver": {
+        "mode": "mt19937",
+        "seed": 5406,
+        "bits": "b0",
+        "xor_key": 112
+      }
+    },
+    {
+      "id": 125,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\07_prng_mt19937_xor\\125_mt19937_s5719_x77\\challenge.png"
+      ],
+      "flag": "flag{sb200_125_mt_5719}",
+      "solver": {
+        "mode": "mt19937",
+        "seed": 5719,
+        "bits": "b0",
+        "xor_key": 119
+      }
+    },
+    {
+      "id": 126,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\07_prng_mt19937_xor\\126_mt19937_s6032_x7e\\challenge.png"
+      ],
+      "flag": "flag{sb200_126_mt_6032}",
+      "solver": {
+        "mode": "mt19937",
+        "seed": 6032,
+        "bits": "b0",
+        "xor_key": 126
+      }
+    },
+    {
+      "id": 127,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\07_prng_mt19937_xor\\127_mt19937_s6345_x85\\challenge.png"
+      ],
+      "flag": "flag{sb200_127_mt_6345}",
+      "solver": {
+        "mode": "mt19937",
+        "seed": 6345,
+        "bits": "b0",
+        "xor_key": 133
+      }
+    },
+    {
+      "id": 128,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\07_prng_mt19937_xor\\128_mt19937_s6658_x8c\\challenge.png"
+      ],
+      "flag": "flag{sb200_128_mt_6658}",
+      "solver": {
+        "mode": "mt19937",
+        "seed": 6658,
+        "bits": "b0",
+        "xor_key": 140
+      }
+    },
+    {
+      "id": 129,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\07_prng_mt19937_xor\\129_mt19937_s6971_x93\\challenge.png"
+      ],
+      "flag": "flag{sb200_129_mt_6971}",
+      "solver": {
+        "mode": "mt19937",
+        "seed": 6971,
+        "bits": "b0",
+        "xor_key": 147
+      }
+    },
+    {
+      "id": 130,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\07_prng_mt19937_xor\\130_mt19937_s7284_x9a\\challenge.png"
+      ],
+      "flag": "flag{sb200_130_mt_7284}",
+      "solver": {
+        "mode": "mt19937",
+        "seed": 7284,
+        "bits": "b0",
+        "xor_key": 154
+      }
+    },
+    {
+      "id": 131,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\08_dual_image_combine\\131_combine_xor_01\\share_a.png",
+        "challenges\\08_dual_image_combine\\131_combine_xor_01\\share_b.png"
+      ],
+      "flag": "flag{sb200_131_xor}",
+      "solver": {
+        "mode": "combine_then_extract",
+        "op": "xor",
+        "bits": "r0"
+      }
+    },
+    {
+      "id": 132,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\08_dual_image_combine\\132_combine_absdiff_02\\share_a.png",
+        "challenges\\08_dual_image_combine\\132_combine_absdiff_02\\share_b.png"
+      ],
+      "flag": "flag{sb200_132_absdiff}",
+      "solver": {
+        "mode": "combine_then_extract",
+        "op": "absdiff",
+        "bits": "r0"
+      }
+    },
+    {
+      "id": 133,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\08_dual_image_combine\\133_combine_sub_03\\share_a.png",
+        "challenges\\08_dual_image_combine\\133_combine_sub_03\\share_b.png"
+      ],
+      "flag": "flag{sb200_133_sub}",
+      "solver": {
+        "mode": "combine_then_extract",
+        "op": "sub",
+        "bits": "r0"
+      }
+    },
+    {
+      "id": 134,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\08_dual_image_combine\\134_combine_add_04\\share_a.png",
+        "challenges\\08_dual_image_combine\\134_combine_add_04\\share_b.png"
+      ],
+      "flag": "flag{sb200_134_add}",
+      "solver": {
+        "mode": "combine_then_extract",
+        "op": "add",
+        "bits": "r0"
+      }
+    },
+    {
+      "id": 135,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\08_dual_image_combine\\135_combine_xor_05\\share_a.png",
+        "challenges\\08_dual_image_combine\\135_combine_xor_05\\share_b.png"
+      ],
+      "flag": "flag{sb200_135_xor}",
+      "solver": {
+        "mode": "combine_then_extract",
+        "op": "xor",
+        "bits": "r0"
+      }
+    },
+    {
+      "id": 136,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\08_dual_image_combine\\136_combine_xor_06\\share_a.png",
+        "challenges\\08_dual_image_combine\\136_combine_xor_06\\share_b.png"
+      ],
+      "flag": "flag{sb200_136_xor}",
+      "solver": {
+        "mode": "combine_then_extract",
+        "op": "xor",
+        "bits": "r0"
+      }
+    },
+    {
+      "id": 137,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\08_dual_image_combine\\137_combine_absdiff_07\\share_a.png",
+        "challenges\\08_dual_image_combine\\137_combine_absdiff_07\\share_b.png"
+      ],
+      "flag": "flag{sb200_137_absdiff}",
+      "solver": {
+        "mode": "combine_then_extract",
+        "op": "absdiff",
+        "bits": "r0"
+      }
+    },
+    {
+      "id": 138,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\08_dual_image_combine\\138_combine_sub_08\\share_a.png",
+        "challenges\\08_dual_image_combine\\138_combine_sub_08\\share_b.png"
+      ],
+      "flag": "flag{sb200_138_sub}",
+      "solver": {
+        "mode": "combine_then_extract",
+        "op": "sub",
+        "bits": "r0"
+      }
+    },
+    {
+      "id": 139,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\08_dual_image_combine\\139_combine_add_09\\share_a.png",
+        "challenges\\08_dual_image_combine\\139_combine_add_09\\share_b.png"
+      ],
+      "flag": "flag{sb200_139_add}",
+      "solver": {
+        "mode": "combine_then_extract",
+        "op": "add",
+        "bits": "r0"
+      }
+    },
+    {
+      "id": 140,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\08_dual_image_combine\\140_combine_xor_10\\share_a.png",
+        "challenges\\08_dual_image_combine\\140_combine_xor_10\\share_b.png"
+      ],
+      "flag": "flag{sb200_140_xor}",
+      "solver": {
+        "mode": "combine_then_extract",
+        "op": "xor",
+        "bits": "r0"
+      }
+    },
+    {
+      "id": 141,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\08_dual_image_combine\\141_combine_xor_11\\share_a.png",
+        "challenges\\08_dual_image_combine\\141_combine_xor_11\\share_b.png"
+      ],
+      "flag": "flag{sb200_141_xor}",
+      "solver": {
+        "mode": "combine_then_extract",
+        "op": "xor",
+        "bits": "r0"
+      }
+    },
+    {
+      "id": 142,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\08_dual_image_combine\\142_combine_absdiff_12\\share_a.png",
+        "challenges\\08_dual_image_combine\\142_combine_absdiff_12\\share_b.png"
+      ],
+      "flag": "flag{sb200_142_absdiff}",
+      "solver": {
+        "mode": "combine_then_extract",
+        "op": "absdiff",
+        "bits": "r0"
+      }
+    },
+    {
+      "id": 143,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\08_dual_image_combine\\143_combine_sub_13\\share_a.png",
+        "challenges\\08_dual_image_combine\\143_combine_sub_13\\share_b.png"
+      ],
+      "flag": "flag{sb200_143_sub}",
+      "solver": {
+        "mode": "combine_then_extract",
+        "op": "sub",
+        "bits": "r0"
+      }
+    },
+    {
+      "id": 144,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\08_dual_image_combine\\144_combine_add_14\\share_a.png",
+        "challenges\\08_dual_image_combine\\144_combine_add_14\\share_b.png"
+      ],
+      "flag": "flag{sb200_144_add}",
+      "solver": {
+        "mode": "combine_then_extract",
+        "op": "add",
+        "bits": "r0"
+      }
+    },
+    {
+      "id": 145,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\08_dual_image_combine\\145_combine_xor_15\\share_a.png",
+        "challenges\\08_dual_image_combine\\145_combine_xor_15\\share_b.png"
+      ],
+      "flag": "flag{sb200_145_xor}",
+      "solver": {
+        "mode": "combine_then_extract",
+        "op": "xor",
+        "bits": "r0"
+      }
+    },
+    {
+      "id": 146,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\09_animated_gif\\146_gif_delays_01\\challenge.gif"
+      ],
+      "flag": "flag{sb200_146_gif}",
+      "solver": {
+        "mode": "gif_delays"
+      }
+    },
+    {
+      "id": 147,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\09_animated_gif\\147_gif_multiframe_or_02\\challenge.gif"
+      ],
+      "flag": "flag{sb200_147_gif}",
+      "solver": {
+        "mode": "gif_frames_or"
+      }
+    },
+    {
+      "id": 148,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\09_animated_gif\\148_gif_delays_03\\challenge.gif"
+      ],
+      "flag": "flag{sb200_148_gif}",
+      "solver": {
+        "mode": "gif_delays"
+      }
+    },
+    {
+      "id": 149,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\09_animated_gif\\149_gif_multiframe_or_04\\challenge.gif"
+      ],
+      "flag": "flag{sb200_149_gif}",
+      "solver": {
+        "mode": "gif_frames_or"
+      }
+    },
+    {
+      "id": 150,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\09_animated_gif\\150_gif_delays_05\\challenge.gif"
+      ],
+      "flag": "flag{sb200_150_gif}",
+      "solver": {
+        "mode": "gif_delays"
+      }
+    },
+    {
+      "id": 151,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\09_animated_gif\\151_gif_multiframe_or_06\\challenge.gif"
+      ],
+      "flag": "flag{sb200_151_gif}",
+      "solver": {
+        "mode": "gif_frames_or"
+      }
+    },
+    {
+      "id": 152,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\09_animated_gif\\152_gif_delays_07\\challenge.gif"
+      ],
+      "flag": "flag{sb200_152_gif}",
+      "solver": {
+        "mode": "gif_delays"
+      }
+    },
+    {
+      "id": 153,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\09_animated_gif\\153_gif_multiframe_or_08\\challenge.gif"
+      ],
+      "flag": "flag{sb200_153_gif}",
+      "solver": {
+        "mode": "gif_frames_or"
+      }
+    },
+    {
+      "id": 154,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\09_animated_gif\\154_gif_delays_09\\challenge.gif"
+      ],
+      "flag": "flag{sb200_154_gif}",
+      "solver": {
+        "mode": "gif_delays"
+      }
+    },
+    {
+      "id": 155,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\09_animated_gif\\155_gif_multiframe_or_10\\challenge.gif"
+      ],
+      "flag": "flag{sb200_155_gif}",
+      "solver": {
+        "mode": "gif_frames_or"
+      }
+    },
+    {
+      "id": 156,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\09_animated_gif\\156_gif_delays_11\\challenge.gif"
+      ],
+      "flag": "flag{sb200_156_gif}",
+      "solver": {
+        "mode": "gif_delays"
+      }
+    },
+    {
+      "id": 157,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\09_animated_gif\\157_gif_multiframe_or_12\\challenge.gif"
+      ],
+      "flag": "flag{sb200_157_gif}",
+      "solver": {
+        "mode": "gif_frames_or"
+      }
+    },
+    {
+      "id": 158,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\09_animated_gif\\158_gif_delays_13\\challenge.gif"
+      ],
+      "flag": "flag{sb200_158_gif}",
+      "solver": {
+        "mode": "gif_delays"
+      }
+    },
+    {
+      "id": 159,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\09_animated_gif\\159_gif_multiframe_or_14\\challenge.gif"
+      ],
+      "flag": "flag{sb200_159_gif}",
+      "solver": {
+        "mode": "gif_frames_or"
+      }
+    },
+    {
+      "id": 160,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\09_animated_gif\\160_gif_delays_15\\challenge.gif"
+      ],
+      "flag": "flag{sb200_160_gif}",
+      "solver": {
+        "mode": "gif_delays"
+      }
+    },
+    {
+      "id": 161,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\10_wav_pcm_lsb\\161_wav_lsb_1b_01\\challenge.wav"
+      ],
+      "flag": "flag{sb200_161_wavlsb}",
+      "solver": {
+        "mode": "wav_lsb",
+        "lsb_bits": 1,
+        "zlib": false
+      }
+    },
+    {
+      "id": 162,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\10_wav_pcm_lsb\\162_wav_lsb_2b_02\\challenge.wav"
+      ],
+      "flag": "flag{sb200_162_wavlsb}",
+      "solver": {
+        "mode": "wav_lsb",
+        "lsb_bits": 2,
+        "zlib": false
+      }
+    },
+    {
+      "id": 163,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\10_wav_pcm_lsb\\163_wav_lsb_zlib_03\\challenge.wav"
+      ],
+      "flag": "flag{sb200_163_wavlsb}",
+      "solver": {
+        "mode": "wav_lsb",
+        "lsb_bits": 1,
+        "zlib": true
+      }
+    },
+    {
+      "id": 164,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\10_wav_pcm_lsb\\164_wav_lsb_2b_04\\challenge.wav"
+      ],
+      "flag": "flag{sb200_164_wavlsb}",
+      "solver": {
+        "mode": "wav_lsb",
+        "lsb_bits": 2,
+        "zlib": false
+      }
+    },
+    {
+      "id": 165,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\10_wav_pcm_lsb\\165_wav_lsb_1b_05\\challenge.wav"
+      ],
+      "flag": "flag{sb200_165_wavlsb}",
+      "solver": {
+        "mode": "wav_lsb",
+        "lsb_bits": 1,
+        "zlib": false
+      }
+    },
+    {
+      "id": 166,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\10_wav_pcm_lsb\\166_wav_lsb_zlib_06\\challenge.wav"
+      ],
+      "flag": "flag{sb200_166_wavlsb}",
+      "solver": {
+        "mode": "wav_lsb",
+        "lsb_bits": 2,
+        "zlib": true
+      }
+    },
+    {
+      "id": 167,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\10_wav_pcm_lsb\\167_wav_lsb_1b_07\\challenge.wav"
+      ],
+      "flag": "flag{sb200_167_wavlsb}",
+      "solver": {
+        "mode": "wav_lsb",
+        "lsb_bits": 1,
+        "zlib": false
+      }
+    },
+    {
+      "id": 168,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\10_wav_pcm_lsb\\168_wav_lsb_2b_08\\challenge.wav"
+      ],
+      "flag": "flag{sb200_168_wavlsb}",
+      "solver": {
+        "mode": "wav_lsb",
+        "lsb_bits": 2,
+        "zlib": false
+      }
+    },
+    {
+      "id": 169,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\10_wav_pcm_lsb\\169_wav_lsb_zlib_09\\challenge.wav"
+      ],
+      "flag": "flag{sb200_169_wavlsb}",
+      "solver": {
+        "mode": "wav_lsb",
+        "lsb_bits": 1,
+        "zlib": true
+      }
+    },
+    {
+      "id": 170,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\10_wav_pcm_lsb\\170_wav_lsb_2b_10\\challenge.wav"
+      ],
+      "flag": "flag{sb200_170_wavlsb}",
+      "solver": {
+        "mode": "wav_lsb",
+        "lsb_bits": 2,
+        "zlib": false
+      }
+    },
+    {
+      "id": 171,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\10_wav_pcm_lsb\\171_wav_lsb_1b_11\\challenge.wav"
+      ],
+      "flag": "flag{sb200_171_wavlsb}",
+      "solver": {
+        "mode": "wav_lsb",
+        "lsb_bits": 1,
+        "zlib": false
+      }
+    },
+    {
+      "id": 172,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\10_wav_pcm_lsb\\172_wav_lsb_zlib_12\\challenge.wav"
+      ],
+      "flag": "flag{sb200_172_wavlsb}",
+      "solver": {
+        "mode": "wav_lsb",
+        "lsb_bits": 2,
+        "zlib": true
+      }
+    },
+    {
+      "id": 173,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\10_wav_pcm_lsb\\173_wav_lsb_1b_13\\challenge.wav"
+      ],
+      "flag": "flag{sb200_173_wavlsb}",
+      "solver": {
+        "mode": "wav_lsb",
+        "lsb_bits": 1,
+        "zlib": false
+      }
+    },
+    {
+      "id": 174,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\10_wav_pcm_lsb\\174_wav_lsb_2b_14\\challenge.wav"
+      ],
+      "flag": "flag{sb200_174_wavlsb}",
+      "solver": {
+        "mode": "wav_lsb",
+        "lsb_bits": 2,
+        "zlib": false
+      }
+    },
+    {
+      "id": 175,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\10_wav_pcm_lsb\\175_wav_lsb_zlib_15\\challenge.wav"
+      ],
+      "flag": "flag{sb200_175_wavlsb}",
+      "solver": {
+        "mode": "wav_lsb",
+        "lsb_bits": 1,
+        "zlib": true
+      }
+    },
+    {
+      "id": 176,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\11_wav_dtmf_morse\\176_dtmf_lr_01\\challenge.wav"
+      ],
+      "flag": "flag{sb200_dtmf_1175#70}",
+      "raw_signal": "1175#70",
+      "solver": {
+        "mode": "wav_dtmf"
+      }
+    },
+    {
+      "id": 177,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\11_wav_dtmf_morse\\177_morse_mono_02\\challenge.wav"
+      ],
+      "flag": "flag{sb200_morse_SB176OK}",
+      "raw_signal": "SB176OK",
+      "solver": {
+        "mode": "wav_morse"
+      }
+    },
+    {
+      "id": 178,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\11_wav_dtmf_morse\\178_dtmf_mono_03\\challenge.wav"
+      ],
+      "flag": "flag{sb200_dtmf_1177#72}",
+      "raw_signal": "1177#72",
+      "solver": {
+        "mode": "wav_dtmf"
+      }
+    },
+    {
+      "id": 179,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\11_wav_dtmf_morse\\179_morse_lr_04\\challenge.wav"
+      ],
+      "flag": "flag{sb200_morse_SB178OK}",
+      "raw_signal": "SB178OK",
+      "solver": {
+        "mode": "wav_morse"
+      }
+    },
+    {
+      "id": 180,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\11_wav_dtmf_morse\\180_dtmf_mono_05\\challenge.wav"
+      ],
+      "flag": "flag{sb200_dtmf_1179#74}",
+      "raw_signal": "1179#74",
+      "solver": {
+        "mode": "wav_dtmf"
+      }
+    },
+    {
+      "id": 181,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\11_wav_dtmf_morse\\181_morse_mono_06\\challenge.wav"
+      ],
+      "flag": "flag{sb200_morse_SB180OK}",
+      "raw_signal": "SB180OK",
+      "solver": {
+        "mode": "wav_morse"
+      }
+    },
+    {
+      "id": 182,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\11_wav_dtmf_morse\\182_dtmf_lr_07\\challenge.wav"
+      ],
+      "flag": "flag{sb200_dtmf_1181#76}",
+      "raw_signal": "1181#76",
+      "solver": {
+        "mode": "wav_dtmf"
+      }
+    },
+    {
+      "id": 183,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\11_wav_dtmf_morse\\183_morse_mono_08\\challenge.wav"
+      ],
+      "flag": "flag{sb200_morse_SB182OK}",
+      "raw_signal": "SB182OK",
+      "solver": {
+        "mode": "wav_morse"
+      }
+    },
+    {
+      "id": 184,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\11_wav_dtmf_morse\\184_dtmf_mono_09\\challenge.wav"
+      ],
+      "flag": "flag{sb200_dtmf_1183#78}",
+      "raw_signal": "1183#78",
+      "solver": {
+        "mode": "wav_dtmf"
+      }
+    },
+    {
+      "id": 185,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\11_wav_dtmf_morse\\185_morse_lr_10\\challenge.wav"
+      ],
+      "flag": "flag{sb200_morse_SB184OK}",
+      "raw_signal": "SB184OK",
+      "solver": {
+        "mode": "wav_morse"
+      }
+    },
+    {
+      "id": 186,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\11_wav_dtmf_morse\\186_dtmf_mono_11\\challenge.wav"
+      ],
+      "flag": "flag{sb200_dtmf_1185#80}",
+      "raw_signal": "1185#80",
+      "solver": {
+        "mode": "wav_dtmf"
+      }
+    },
+    {
+      "id": 187,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\11_wav_dtmf_morse\\187_morse_mono_12\\challenge.wav"
+      ],
+      "flag": "flag{sb200_morse_SB186OK}",
+      "raw_signal": "SB186OK",
+      "solver": {
+        "mode": "wav_morse"
+      }
+    },
+    {
+      "id": 188,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Hard",
+      "files": [
+        "challenges\\11_wav_dtmf_morse\\188_dtmf_lr_13\\challenge.wav"
+      ],
+      "flag": "flag{sb200_dtmf_1187#82}",
+      "raw_signal": "1187#82",
+      "solver": {
+        "mode": "wav_dtmf"
+      }
+    },
+    {
+      "id": 189,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\11_wav_dtmf_morse\\189_morse_mono_14\\challenge.wav"
+      ],
+      "flag": "flag{sb200_morse_SB188OK}",
+      "raw_signal": "SB188OK",
+      "solver": {
+        "mode": "wav_morse"
+      }
+    },
+    {
+      "id": 190,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Medium",
+      "files": [
+        "challenges\\11_wav_dtmf_morse\\190_dtmf_mono_15\\challenge.wav"
+      ],
+      "flag": "flag{sb200_dtmf_1189#84}",
+      "raw_signal": "1189#84",
+      "solver": {
+        "mode": "wav_dtmf"
+      }
+    },
+    {
+      "id": 191,
+      "category": "12_multi_layer_insane",
+      "difficulty": "Insane",
+      "files": [
+        "challenges\\12_multi_layer_insane\\191_insane_chain_01\\challenge_broken.png"
+      ],
+      "flag": "flag{sb200_insane_191}",
+      "solver": {
+        "mode": "insane_chain",
+        "seed": 9001,
+        "bits": "r0",
+        "xor_key": 85
+      }
+    },
+    {
+      "id": 192,
+      "category": "12_multi_layer_insane",
+      "difficulty": "Insane",
+      "files": [
+        "challenges\\12_multi_layer_insane\\192_insane_chain_02\\challenge_broken.png"
+      ],
+      "flag": "flag{sb200_insane_192}",
+      "solver": {
+        "mode": "insane_chain",
+        "seed": 9112,
+        "bits": "r0",
+        "xor_key": 94
+      }
+    },
+    {
+      "id": 193,
+      "category": "12_multi_layer_insane",
+      "difficulty": "Insane",
+      "files": [
+        "challenges\\12_multi_layer_insane\\193_insane_chain_03\\challenge_broken.png"
+      ],
+      "flag": "flag{sb200_insane_193}",
+      "solver": {
+        "mode": "insane_chain",
+        "seed": 9223,
+        "bits": "r0",
+        "xor_key": 103
+      }
+    },
+    {
+      "id": 194,
+      "category": "12_multi_layer_insane",
+      "difficulty": "Insane",
+      "files": [
+        "challenges\\12_multi_layer_insane\\194_insane_chain_04\\challenge_broken.png"
+      ],
+      "flag": "flag{sb200_insane_194}",
+      "solver": {
+        "mode": "insane_chain",
+        "seed": 9334,
+        "bits": "r0",
+        "xor_key": 112
+      }
+    },
+    {
+      "id": 195,
+      "category": "12_multi_layer_insane",
+      "difficulty": "Insane",
+      "files": [
+        "challenges\\12_multi_layer_insane\\195_insane_chain_05\\challenge_broken.png"
+      ],
+      "flag": "flag{sb200_insane_195}",
+      "solver": {
+        "mode": "insane_chain",
+        "seed": 9445,
+        "bits": "r0",
+        "xor_key": 121
+      }
+    },
+    {
+      "id": 196,
+      "category": "12_multi_layer_insane",
+      "difficulty": "Insane",
+      "files": [
+        "challenges\\12_multi_layer_insane\\196_insane_chain_06\\challenge_broken.png"
+      ],
+      "flag": "flag{sb200_insane_196}",
+      "solver": {
+        "mode": "insane_chain",
+        "seed": 9556,
+        "bits": "r0",
+        "xor_key": 130
+      }
+    },
+    {
+      "id": 197,
+      "category": "12_multi_layer_insane",
+      "difficulty": "Insane",
+      "files": [
+        "challenges\\12_multi_layer_insane\\197_insane_chain_07\\challenge_broken.png"
+      ],
+      "flag": "flag{sb200_insane_197}",
+      "solver": {
+        "mode": "insane_chain",
+        "seed": 9667,
+        "bits": "r0",
+        "xor_key": 139
+      }
+    },
+    {
+      "id": 198,
+      "category": "12_multi_layer_insane",
+      "difficulty": "Insane",
+      "files": [
+        "challenges\\12_multi_layer_insane\\198_insane_chain_08\\challenge_broken.png"
+      ],
+      "flag": "flag{sb200_insane_198}",
+      "solver": {
+        "mode": "insane_chain",
+        "seed": 9778,
+        "bits": "r0",
+        "xor_key": 148
+      }
+    },
+    {
+      "id": 199,
+      "category": "12_multi_layer_insane",
+      "difficulty": "Insane",
+      "files": [
+        "challenges\\12_multi_layer_insane\\199_insane_chain_09\\challenge_broken.png"
+      ],
+      "flag": "flag{sb200_insane_199}",
+      "solver": {
+        "mode": "insane_chain",
+        "seed": 9889,
+        "bits": "r0",
+        "xor_key": 157
+      }
+    },
+    {
+      "id": 200,
+      "category": "12_multi_layer_insane",
+      "difficulty": "Insane",
+      "files": [
+        "challenges\\12_multi_layer_insane\\200_insane_chain_10\\challenge_broken.png"
+      ],
+      "flag": "flag{sb200_insane_200}",
+      "solver": {
+        "mode": "insane_chain",
+        "seed": 10000,
+        "bits": "r0",
+        "xor_key": 166
+      }
+    }
+  ]
+}

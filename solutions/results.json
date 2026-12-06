@@ -1,0 +1,2666 @@
+{
+  "total": 200,
+  "passed": 200,
+  "wall_seconds": 20.79,
+  "results": [
+    {
+      "id": 1,
+      "category": "01_lsb_channels",
+      "difficulty": "Easy",
+      "solved": true,
+      "expected": "flag{sb200_001_r0}",
+      "recovered": "flag{sb200_001_r0}",
+      "elapsed_ms": 86.02,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0 --order rgba --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 2,
+      "category": "01_lsb_channels",
+      "difficulty": "Easy",
+      "solved": true,
+      "expected": "flag{sb200_002_g0}",
+      "recovered": "flag{sb200_002_g0}",
+      "elapsed_ms": 82.27,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits g0 --order rgba --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 3,
+      "category": "01_lsb_channels",
+      "difficulty": "Easy",
+      "solved": true,
+      "expected": "flag{sb200_003_b0}",
+      "recovered": "flag{sb200_003_b0}",
+      "elapsed_ms": 84.16,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --order rgba --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 4,
+      "category": "01_lsb_channels",
+      "difficulty": "Easy",
+      "solved": true,
+      "expected": "flag{sb200_004_a0}",
+      "recovered": "flag{sb200_004_a0}",
+      "elapsed_ms": 80.11,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits a0 --order rgba --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 5,
+      "category": "01_lsb_channels",
+      "difficulty": "Easy",
+      "solved": true,
+      "expected": "flag{sb200_005_rgb0}",
+      "recovered": "flag{sb200_005_rgb0}",
+      "elapsed_ms": 82.23,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0,g0,b0 --order rgba --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 6,
+      "category": "01_lsb_channels",
+      "difficulty": "Easy",
+      "solved": true,
+      "expected": "flag{sb200_006_bgr0}",
+      "recovered": "flag{sb200_006_bgr0}",
+      "elapsed_ms": 84.14,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0,g0,r0 --order bgr --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 7,
+      "category": "01_lsb_channels",
+      "difficulty": "Easy",
+      "solved": true,
+      "expected": "flag{sb200_007_rgba0}",
+      "recovered": "flag{sb200_007_rgba0}",
+      "elapsed_ms": 83.22,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0,g0,b0,a0 --order rgba --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 8,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_008_r0_col}",
+      "recovered": "flag{sb200_008_r0_col}",
+      "elapsed_ms": 83.31,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0 --order rgba --carve --col-major"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 9,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_009_rgb0_col}",
+      "recovered": "flag{sb200_009_rgb0_col}",
+      "elapsed_ms": 83.54,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0,g0,b0 --order rgba --carve --col-major"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 10,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_010_r1}",
+      "recovered": "flag{sb200_010_r1}",
+      "elapsed_ms": 82.93,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r1 --order rgba --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 11,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_011_g1}",
+      "recovered": "flag{sb200_011_g1}",
+      "elapsed_ms": 80.76,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits g1 --order rgba --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 12,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_012_b2}",
+      "recovered": "flag{sb200_012_b2}",
+      "elapsed_ms": 82.74,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b2 --order rgba --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 13,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_013_a1}",
+      "recovered": "flag{sb200_013_a1}",
+      "elapsed_ms": 83.14,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits a1 --order rgba --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 14,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_014_g0_lsbbytes}",
+      "recovered": "flag{sb200_014_g0_lsbbytes}",
+      "elapsed_ms": 83.97,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits g0 --order rgba --carve --lsb-bytes"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 15,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_015_b0_lsbbytes}",
+      "recovered": "flag{sb200_015_b0_lsbbytes}",
+      "elapsed_ms": 82.09,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --order rgba --carve --lsb-bytes"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 16,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_016_rgb0_lsbbytes}",
+      "recovered": "flag{sb200_016_rgb0_lsbbytes}",
+      "elapsed_ms": 82.37,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0,g0,b0 --order rgba --carve --lsb-bytes"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 17,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_017_r2_col}",
+      "recovered": "flag{sb200_017_r2_col}",
+      "elapsed_ms": 82.43,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r2 --order rgba --carve --col-major"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 18,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_018_a0_col}",
+      "recovered": "flag{sb200_018_a0_col}",
+      "elapsed_ms": 84.19,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits a0 --order rgba --carve --col-major"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 19,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_019_r3}",
+      "recovered": "flag{sb200_019_r3}",
+      "elapsed_ms": 82.6,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r3 --order rgba --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 20,
+      "category": "01_lsb_channels",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_020_b1_col}",
+      "recovered": "flag{sb200_020_b1_col}",
+      "elapsed_ms": 80.38,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b1 --order rgba --carve --col-major"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 21,
+      "category": "02_trailing_eof",
+      "difficulty": "Easy",
+      "solved": true,
+      "expected": "flag{sb200_021_eof_png}",
+      "recovered": "flag{sb200_021_eof_png}",
+      "elapsed_ms": 98.33,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 22,
+      "category": "02_trailing_eof",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_022_eof_png}",
+      "recovered": "flag{sb200_022_eof_png}",
+      "elapsed_ms": 184.5,
+      "commands": [
+        "stegsolve-rs inspect challenge.png",
+        "stegsolve-rs carve challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 23,
+      "category": "02_trailing_eof",
+      "difficulty": "Easy",
+      "solved": true,
+      "expected": "flag{sb200_023_eof_jpg}",
+      "recovered": "flag{sb200_023_eof_jpg}",
+      "elapsed_ms": 98.42,
+      "commands": [
+        "stegsolve-rs inspect challenge.jpg"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 24,
+      "category": "02_trailing_eof",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_024_eof_png}",
+      "recovered": "flag{sb200_024_eof_png}",
+      "elapsed_ms": 184.6,
+      "commands": [
+        "stegsolve-rs inspect challenge.png",
+        "stegsolve-rs carve challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 25,
+      "category": "02_trailing_eof",
+      "difficulty": "Easy",
+      "solved": true,
+      "expected": "flag{sb200_025_eof_png}",
+      "recovered": "flag{sb200_025_eof_png}",
+      "elapsed_ms": 99.22,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 26,
+      "category": "02_trailing_eof",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_026_eof_jpg}",
+      "recovered": "flag{sb200_026_eof_jpg}",
+      "elapsed_ms": 180.72,
+      "commands": [
+        "stegsolve-rs inspect challenge.jpg",
+        "stegsolve-rs carve challenge.jpg"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 27,
+      "category": "02_trailing_eof",
+      "difficulty": "Easy",
+      "solved": true,
+      "expected": "flag{sb200_027_eof_png}",
+      "recovered": "flag{sb200_027_eof_png}",
+      "elapsed_ms": 102.12,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 28,
+      "category": "02_trailing_eof",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_028_eof_png}",
+      "recovered": "flag{sb200_028_eof_png}",
+      "elapsed_ms": 181.01,
+      "commands": [
+        "stegsolve-rs inspect challenge.png",
+        "stegsolve-rs carve challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 29,
+      "category": "02_trailing_eof",
+      "difficulty": "Easy",
+      "solved": true,
+      "expected": "flag{sb200_029_eof_jpg}",
+      "recovered": "flag{sb200_029_eof_jpg}",
+      "elapsed_ms": 100.01,
+      "commands": [
+        "stegsolve-rs inspect challenge.jpg"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 30,
+      "category": "02_trailing_eof",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_030_eof_png}",
+      "recovered": "flag{sb200_030_eof_png}",
+      "elapsed_ms": 199.74,
+      "commands": [
+        "stegsolve-rs inspect challenge.png",
+        "stegsolve-rs carve challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 31,
+      "category": "02_trailing_eof",
+      "difficulty": "Easy",
+      "solved": true,
+      "expected": "flag{sb200_031_eof_png}",
+      "recovered": "flag{sb200_031_eof_png}",
+      "elapsed_ms": 99.44,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 32,
+      "category": "02_trailing_eof",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_032_eof_jpg}",
+      "recovered": "flag{sb200_032_eof_jpg}",
+      "elapsed_ms": 198.85,
+      "commands": [
+        "stegsolve-rs inspect challenge.jpg",
+        "stegsolve-rs carve challenge.jpg"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 33,
+      "category": "02_trailing_eof",
+      "difficulty": "Easy",
+      "solved": true,
+      "expected": "flag{sb200_033_eof_png}",
+      "recovered": "flag{sb200_033_eof_png}",
+      "elapsed_ms": 99.39,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 34,
+      "category": "02_trailing_eof",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_034_eof_png}",
+      "recovered": "flag{sb200_034_eof_png}",
+      "elapsed_ms": 182.41,
+      "commands": [
+        "stegsolve-rs inspect challenge.png",
+        "stegsolve-rs carve challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 35,
+      "category": "02_trailing_eof",
+      "difficulty": "Easy",
+      "solved": true,
+      "expected": "flag{sb200_035_eof_jpg}",
+      "recovered": "flag{sb200_035_eof_jpg}",
+      "elapsed_ms": 100.82,
+      "commands": [
+        "stegsolve-rs inspect challenge.jpg"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 36,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_036_ztxt_01}",
+      "recovered": "flag{sb200_036_ztxt_01}",
+      "elapsed_ms": 84.51,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 37,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_037_custom_chunk_02}",
+      "recovered": "flag{sb200_037_custom_chunk_02}",
+      "elapsed_ms": 95.18,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 38,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_038_idat_slack_03}",
+      "recovered": "flag{sb200_038_idat_slack_03}",
+      "elapsed_ms": 85.98,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 39,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_039_idat_slack_xor_04}",
+      "recovered": "flag{sb200_039_idat_slack_xor_04}",
+      "elapsed_ms": 82.17,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 40,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_040_ztxt_05}",
+      "recovered": "flag{sb200_040_ztxt_05}",
+      "elapsed_ms": 100.02,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 41,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_041_custom_chunk_06}",
+      "recovered": "flag{sb200_041_custom_chunk_06}",
+      "elapsed_ms": 81.93,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 42,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_042_idat_slack_07}",
+      "recovered": "flag{sb200_042_idat_slack_07}",
+      "elapsed_ms": 93.46,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 43,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_043_idat_slack_xor_08}",
+      "recovered": "flag{sb200_043_idat_slack_xor_08}",
+      "elapsed_ms": 89.38,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 44,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_044_ztxt_09}",
+      "recovered": "flag{sb200_044_ztxt_09}",
+      "elapsed_ms": 83.05,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 45,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_045_custom_chunk_10}",
+      "recovered": "flag{sb200_045_custom_chunk_10}",
+      "elapsed_ms": 81.23,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 46,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_046_idat_slack_11}",
+      "recovered": "flag{sb200_046_idat_slack_11}",
+      "elapsed_ms": 83.09,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 47,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_047_idat_slack_xor_12}",
+      "recovered": "flag{sb200_047_idat_slack_xor_12}",
+      "elapsed_ms": 83.19,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 48,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_048_ztxt_13}",
+      "recovered": "flag{sb200_048_ztxt_13}",
+      "elapsed_ms": 82.51,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 49,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_049_custom_chunk_14}",
+      "recovered": "flag{sb200_049_custom_chunk_14}",
+      "elapsed_ms": 83.44,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 50,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_050_idat_slack_15}",
+      "recovered": "flag{sb200_050_idat_slack_15}",
+      "elapsed_ms": 96.72,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 51,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_051_idat_slack_xor_16}",
+      "recovered": "flag{sb200_051_idat_slack_xor_16}",
+      "elapsed_ms": 86.07,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 52,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_052_ztxt_17}",
+      "recovered": "flag{sb200_052_ztxt_17}",
+      "elapsed_ms": 83.47,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 53,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_053_custom_chunk_18}",
+      "recovered": "flag{sb200_053_custom_chunk_18}",
+      "elapsed_ms": 96.28,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 54,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_054_idat_slack_19}",
+      "recovered": "flag{sb200_054_idat_slack_19}",
+      "elapsed_ms": 83.4,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 55,
+      "category": "03_png_chunks_idat",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_055_idat_slack_xor_20}",
+      "recovered": "flag{sb200_055_idat_slack_xor_20}",
+      "elapsed_ms": 84.18,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 56,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_056_bad_height_01}",
+      "recovered": "flag{sb200_056_bad_height_01}",
+      "elapsed_ms": 148.32,
+      "commands": [
+        "stegsolve-rs repair-png broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 57,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_057_bad_width_02}",
+      "recovered": "flag{sb200_057_bad_width_02}",
+      "elapsed_ms": 149.84,
+      "commands": [
+        "stegsolve-rs repair-png broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 58,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_058_bad_wh_03}",
+      "recovered": "flag{sb200_058_bad_wh_03}",
+      "elapsed_ms": 149.73,
+      "commands": [
+        "stegsolve-rs repair-png broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 59,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_059_bad_height_04}",
+      "recovered": "flag{sb200_059_bad_height_04}",
+      "elapsed_ms": 149.46,
+      "commands": [
+        "stegsolve-rs repair-png broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 60,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_060_bad_width_05}",
+      "recovered": "flag{sb200_060_bad_width_05}",
+      "elapsed_ms": 149.26,
+      "commands": [
+        "stegsolve-rs repair-png broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 61,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_061_bad_wh_06}",
+      "recovered": "flag{sb200_061_bad_wh_06}",
+      "elapsed_ms": 149.32,
+      "commands": [
+        "stegsolve-rs repair-png broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 62,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_062_bad_height_07}",
+      "recovered": "flag{sb200_062_bad_height_07}",
+      "elapsed_ms": 148.02,
+      "commands": [
+        "stegsolve-rs repair-png broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 63,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_063_bad_width_08}",
+      "recovered": "flag{sb200_063_bad_width_08}",
+      "elapsed_ms": 149.05,
+      "commands": [
+        "stegsolve-rs repair-png broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 64,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_064_bad_wh_09}",
+      "recovered": "flag{sb200_064_bad_wh_09}",
+      "elapsed_ms": 149.26,
+      "commands": [
+        "stegsolve-rs repair-png broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 65,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_065_bad_height_10}",
+      "recovered": "flag{sb200_065_bad_height_10}",
+      "elapsed_ms": 149.18,
+      "commands": [
+        "stegsolve-rs repair-png broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 66,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_066_bad_width_11}",
+      "recovered": "flag{sb200_066_bad_width_11}",
+      "elapsed_ms": 150.61,
+      "commands": [
+        "stegsolve-rs repair-png broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 67,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_067_bad_wh_12}",
+      "recovered": "flag{sb200_067_bad_wh_12}",
+      "elapsed_ms": 147.47,
+      "commands": [
+        "stegsolve-rs repair-png broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 68,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_068_bad_height_13}",
+      "recovered": "flag{sb200_068_bad_height_13}",
+      "elapsed_ms": 151.29,
+      "commands": [
+        "stegsolve-rs repair-png broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 69,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_069_bad_width_14}",
+      "recovered": "flag{sb200_069_bad_width_14}",
+      "elapsed_ms": 172.2,
+      "commands": [
+        "stegsolve-rs repair-png broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 70,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_070_bad_wh_15}",
+      "recovered": "flag{sb200_070_bad_wh_15}",
+      "elapsed_ms": 258.64,
+      "commands": [
+        "stegsolve-rs repair-png broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 71,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_071_bad_height_16}",
+      "recovered": "flag{sb200_071_bad_height_16}",
+      "elapsed_ms": 180.16,
+      "commands": [
+        "stegsolve-rs repair-png broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 72,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_072_bad_width_17}",
+      "recovered": "flag{sb200_072_bad_width_17}",
+      "elapsed_ms": 164.68,
+      "commands": [
+        "stegsolve-rs repair-png broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 73,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_073_bad_wh_18}",
+      "recovered": "flag{sb200_073_bad_wh_18}",
+      "elapsed_ms": 147.81,
+      "commands": [
+        "stegsolve-rs repair-png broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 74,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_074_bad_height_19}",
+      "recovered": "flag{sb200_074_bad_height_19}",
+      "elapsed_ms": 150.98,
+      "commands": [
+        "stegsolve-rs repair-png broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 75,
+      "category": "04_png_ihdr_crc",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_075_bad_width_20}",
+      "recovered": "flag{sb200_075_bad_width_20}",
+      "elapsed_ms": 168.34,
+      "commands": [
+        "stegsolve-rs repair-png broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 76,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_076_filter_bytes_01}",
+      "recovered": "flag{sb200_076_filter_bytes_01}",
+      "elapsed_ms": 79.02,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 77,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_077_plte_lsb_02}",
+      "recovered": "flag{sb200_077_plte_lsb_02}",
+      "elapsed_ms": 83.17,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 78,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_078_filter_bytes_03}",
+      "recovered": "flag{sb200_078_filter_bytes_03}",
+      "elapsed_ms": 65.52,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 79,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_079_plte_lsb_04}",
+      "recovered": "flag{sb200_079_plte_lsb_04}",
+      "elapsed_ms": 82.74,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 80,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_080_filter_bytes_05}",
+      "recovered": "flag{sb200_080_filter_bytes_05}",
+      "elapsed_ms": 65.93,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 81,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_081_plte_lsb_06}",
+      "recovered": "flag{sb200_081_plte_lsb_06}",
+      "elapsed_ms": 79.82,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 82,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_082_filter_bytes_07}",
+      "recovered": "flag{sb200_082_filter_bytes_07}",
+      "elapsed_ms": 67.57,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 83,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_083_plte_lsb_08}",
+      "recovered": "flag{sb200_083_plte_lsb_08}",
+      "elapsed_ms": 81.27,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 84,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_084_filter_bytes_09}",
+      "recovered": "flag{sb200_084_filter_bytes_09}",
+      "elapsed_ms": 65.44,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 85,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_085_plte_lsb_10}",
+      "recovered": "flag{sb200_085_plte_lsb_10}",
+      "elapsed_ms": 84.66,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 86,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_086_filter_bytes_11}",
+      "recovered": "flag{sb200_086_filter_bytes_11}",
+      "elapsed_ms": 67.63,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 87,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_087_plte_lsb_12}",
+      "recovered": "flag{sb200_087_plte_lsb_12}",
+      "elapsed_ms": 83.27,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 88,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_088_filter_bytes_13}",
+      "recovered": "flag{sb200_088_filter_bytes_13}",
+      "elapsed_ms": 83.25,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 89,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_089_plte_lsb_14}",
+      "recovered": "flag{sb200_089_plte_lsb_14}",
+      "elapsed_ms": 82.08,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 90,
+      "category": "05_png_filter_plte",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_090_filter_bytes_15}",
+      "recovered": "flag{sb200_090_filter_bytes_15}",
+      "elapsed_ms": 66.68,
+      "commands": [
+        "stegsolve-rs inspect challenge.png"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 91,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_091_hilbert}",
+      "recovered": "flag{sb200_091_hilbert}",
+      "elapsed_ms": 80.59,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0 --traversal hilbert --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 92,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_092_spiral}",
+      "recovered": "flag{sb200_092_spiral}",
+      "elapsed_ms": 85.03,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0,g0,b0 --traversal spiral --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 93,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_093_zigzag}",
+      "recovered": "flag{sb200_093_zigzag}",
+      "elapsed_ms": 79.68,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0,g0,b0 --traversal zigzag --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 94,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_094_rgb_parity}",
+      "recovered": "flag{sb200_094_rgb_parity}",
+      "elapsed_ms": 82.78,
+      "commands": [
+        "stegsolve-rs extract challenge.png --rgb-parity --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 95,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_095_hilbert}",
+      "recovered": "flag{sb200_095_hilbert}",
+      "elapsed_ms": 84.91,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0 --traversal hilbert --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 96,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_096_spiral}",
+      "recovered": "flag{sb200_096_spiral}",
+      "elapsed_ms": 78.71,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0,g0,b0 --traversal spiral --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 97,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_097_zigzag}",
+      "recovered": "flag{sb200_097_zigzag}",
+      "elapsed_ms": 87.32,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0,g0,b0 --traversal zigzag --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 98,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_098_rgb_parity}",
+      "recovered": "flag{sb200_098_rgb_parity}",
+      "elapsed_ms": 117.6,
+      "commands": [
+        "stegsolve-rs extract challenge.png --rgb-parity --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 99,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_099_hilbert}",
+      "recovered": "flag{sb200_099_hilbert}",
+      "elapsed_ms": 110.6,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0 --traversal hilbert --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 100,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_100_spiral}",
+      "recovered": "flag{sb200_100_spiral}",
+      "elapsed_ms": 85.7,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0,g0,b0 --traversal spiral --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 101,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_101_zigzag}",
+      "recovered": "flag{sb200_101_zigzag}",
+      "elapsed_ms": 78.36,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0,g0,b0 --traversal zigzag --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 102,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_102_rgb_parity}",
+      "recovered": "flag{sb200_102_rgb_parity}",
+      "elapsed_ms": 85.41,
+      "commands": [
+        "stegsolve-rs extract challenge.png --rgb-parity --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 103,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_103_hilbert}",
+      "recovered": "flag{sb200_103_hilbert}",
+      "elapsed_ms": 82.91,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0 --traversal hilbert --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 104,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_104_spiral}",
+      "recovered": "flag{sb200_104_spiral}",
+      "elapsed_ms": 80.29,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0,g0,b0 --traversal spiral --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 105,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_105_zigzag}",
+      "recovered": "flag{sb200_105_zigzag}",
+      "elapsed_ms": 83.55,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0,g0,b0 --traversal zigzag --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 106,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_106_rgb_parity}",
+      "recovered": "flag{sb200_106_rgb_parity}",
+      "elapsed_ms": 83.3,
+      "commands": [
+        "stegsolve-rs extract challenge.png --rgb-parity --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 107,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_107_hilbert}",
+      "recovered": "flag{sb200_107_hilbert}",
+      "elapsed_ms": 78.81,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0 --traversal hilbert --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 108,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_108_spiral}",
+      "recovered": "flag{sb200_108_spiral}",
+      "elapsed_ms": 71.35,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0,g0,b0 --traversal spiral --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 109,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_109_zigzag}",
+      "recovered": "flag{sb200_109_zigzag}",
+      "elapsed_ms": 80.34,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits r0,g0,b0 --traversal zigzag --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 110,
+      "category": "06_non_linear_traversals",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_110_rgb_parity}",
+      "recovered": "flag{sb200_110_rgb_parity}",
+      "elapsed_ms": 82.7,
+      "commands": [
+        "stegsolve-rs extract challenge.png --rgb-parity --carve"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 111,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_111_mt_1337}",
+      "recovered": "flag{sb200_111_mt_1337}",
+      "elapsed_ms": 84.43,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --traversal mt19937 --seed 1337 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 112,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_112_mt_1650}",
+      "recovered": "flag{sb200_112_mt_1650}",
+      "elapsed_ms": 81.8,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --traversal mt19937 --seed 1650 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 113,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_113_mt_1963}",
+      "recovered": "flag{sb200_113_mt_1963}",
+      "elapsed_ms": 83.26,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --traversal mt19937 --seed 1963 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 114,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_114_mt_2276}",
+      "recovered": "flag{sb200_114_mt_2276}",
+      "elapsed_ms": 82.72,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --traversal mt19937 --seed 2276 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 115,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_115_mt_2589}",
+      "recovered": "flag{sb200_115_mt_2589}",
+      "elapsed_ms": 81.6,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --traversal mt19937 --seed 2589 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 116,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_116_mt_2902}",
+      "recovered": "flag{sb200_116_mt_2902}",
+      "elapsed_ms": 83.56,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --traversal mt19937 --seed 2902 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 117,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_117_mt_3215}",
+      "recovered": "flag{sb200_117_mt_3215}",
+      "elapsed_ms": 82.75,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --traversal mt19937 --seed 3215 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 118,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_118_mt_3528}",
+      "recovered": "flag{sb200_118_mt_3528}",
+      "elapsed_ms": 81.33,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --traversal mt19937 --seed 3528 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 119,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_119_mt_3841}",
+      "recovered": "flag{sb200_119_mt_3841}",
+      "elapsed_ms": 83.56,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --traversal mt19937 --seed 3841 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 120,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_120_mt_4154}",
+      "recovered": "flag{sb200_120_mt_4154}",
+      "elapsed_ms": 83.3,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --traversal mt19937 --seed 4154 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 121,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_121_mt_4467}",
+      "recovered": "flag{sb200_121_mt_4467}",
+      "elapsed_ms": 81.23,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --traversal mt19937 --seed 4467 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 122,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_122_mt_4780}",
+      "recovered": "flag{sb200_122_mt_4780}",
+      "elapsed_ms": 84.16,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --traversal mt19937 --seed 4780 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 123,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_123_mt_5093}",
+      "recovered": "flag{sb200_123_mt_5093}",
+      "elapsed_ms": 75.72,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --traversal mt19937 --seed 5093 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 124,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_124_mt_5406}",
+      "recovered": "flag{sb200_124_mt_5406}",
+      "elapsed_ms": 87.14,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --traversal mt19937 --seed 5406 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 125,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_125_mt_5719}",
+      "recovered": "flag{sb200_125_mt_5719}",
+      "elapsed_ms": 84.61,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --traversal mt19937 --seed 5719 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 126,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_126_mt_6032}",
+      "recovered": "flag{sb200_126_mt_6032}",
+      "elapsed_ms": 84.81,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --traversal mt19937 --seed 6032 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 127,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_127_mt_6345}",
+      "recovered": "flag{sb200_127_mt_6345}",
+      "elapsed_ms": 79.86,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --traversal mt19937 --seed 6345 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 128,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_128_mt_6658}",
+      "recovered": "flag{sb200_128_mt_6658}",
+      "elapsed_ms": 82.69,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --traversal mt19937 --seed 6658 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 129,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_129_mt_6971}",
+      "recovered": "flag{sb200_129_mt_6971}",
+      "elapsed_ms": 85.25,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --traversal mt19937 --seed 6971 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 130,
+      "category": "07_prng_mt19937_xor",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_130_mt_7284}",
+      "recovered": "flag{sb200_130_mt_7284}",
+      "elapsed_ms": 80.66,
+      "commands": [
+        "stegsolve-rs extract challenge.png --bits b0 --traversal mt19937 --seed 7284 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 131,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_131_xor}",
+      "recovered": "flag{sb200_131_xor}",
+      "elapsed_ms": 134.43,
+      "commands": [
+        "stegsolve-rs combine share_a.png share_b.png --op xor",
+        "stegsolve-rs extract combined.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 132,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_132_absdiff}",
+      "recovered": "flag{sb200_132_absdiff}",
+      "elapsed_ms": 147.91,
+      "commands": [
+        "stegsolve-rs combine share_a.png share_b.png --op absdiff",
+        "stegsolve-rs extract combined.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 133,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_133_sub}",
+      "recovered": "flag{sb200_133_sub}",
+      "elapsed_ms": 133.14,
+      "commands": [
+        "stegsolve-rs combine share_a.png share_b.png --op sub",
+        "stegsolve-rs extract combined.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 134,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_134_add}",
+      "recovered": "flag{sb200_134_add}",
+      "elapsed_ms": 134.5,
+      "commands": [
+        "stegsolve-rs combine share_a.png share_b.png --op add",
+        "stegsolve-rs extract combined.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 135,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_135_xor}",
+      "recovered": "flag{sb200_135_xor}",
+      "elapsed_ms": 147.9,
+      "commands": [
+        "stegsolve-rs combine share_a.png share_b.png --op xor",
+        "stegsolve-rs extract combined.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 136,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_136_xor}",
+      "recovered": "flag{sb200_136_xor}",
+      "elapsed_ms": 145.01,
+      "commands": [
+        "stegsolve-rs combine share_a.png share_b.png --op xor",
+        "stegsolve-rs extract combined.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 137,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_137_absdiff}",
+      "recovered": "flag{sb200_137_absdiff}",
+      "elapsed_ms": 137.2,
+      "commands": [
+        "stegsolve-rs combine share_a.png share_b.png --op absdiff",
+        "stegsolve-rs extract combined.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 138,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_138_sub}",
+      "recovered": "flag{sb200_138_sub}",
+      "elapsed_ms": 133.26,
+      "commands": [
+        "stegsolve-rs combine share_a.png share_b.png --op sub",
+        "stegsolve-rs extract combined.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 139,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_139_add}",
+      "recovered": "flag{sb200_139_add}",
+      "elapsed_ms": 146.64,
+      "commands": [
+        "stegsolve-rs combine share_a.png share_b.png --op add",
+        "stegsolve-rs extract combined.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 140,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_140_xor}",
+      "recovered": "flag{sb200_140_xor}",
+      "elapsed_ms": 134.45,
+      "commands": [
+        "stegsolve-rs combine share_a.png share_b.png --op xor",
+        "stegsolve-rs extract combined.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 141,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_141_xor}",
+      "recovered": "flag{sb200_141_xor}",
+      "elapsed_ms": 150.8,
+      "commands": [
+        "stegsolve-rs combine share_a.png share_b.png --op xor",
+        "stegsolve-rs extract combined.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 142,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_142_absdiff}",
+      "recovered": "flag{sb200_142_absdiff}",
+      "elapsed_ms": 145.75,
+      "commands": [
+        "stegsolve-rs combine share_a.png share_b.png --op absdiff",
+        "stegsolve-rs extract combined.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 143,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_143_sub}",
+      "recovered": "flag{sb200_143_sub}",
+      "elapsed_ms": 146.97,
+      "commands": [
+        "stegsolve-rs combine share_a.png share_b.png --op sub",
+        "stegsolve-rs extract combined.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 144,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_144_add}",
+      "recovered": "flag{sb200_144_add}",
+      "elapsed_ms": 173.21,
+      "commands": [
+        "stegsolve-rs combine share_a.png share_b.png --op add",
+        "stegsolve-rs extract combined.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 145,
+      "category": "08_dual_image_combine",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_145_xor}",
+      "recovered": "flag{sb200_145_xor}",
+      "elapsed_ms": 146.31,
+      "commands": [
+        "stegsolve-rs combine share_a.png share_b.png --op xor",
+        "stegsolve-rs extract combined.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 146,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_146_gif}",
+      "recovered": "flag{sb200_146_gif}",
+      "elapsed_ms": 81.42,
+      "commands": [
+        "stegsolve-rs inspect challenge.gif"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 147,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_147_gif}",
+      "recovered": "flag{sb200_147_gif}",
+      "elapsed_ms": 132.97,
+      "commands": [
+        "stegsolve-rs frames-combine challenge.gif --op or",
+        "stegsolve-rs extract frames_or.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 148,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_148_gif}",
+      "recovered": "flag{sb200_148_gif}",
+      "elapsed_ms": 68.04,
+      "commands": [
+        "stegsolve-rs inspect challenge.gif"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 149,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_149_gif}",
+      "recovered": "flag{sb200_149_gif}",
+      "elapsed_ms": 145.27,
+      "commands": [
+        "stegsolve-rs frames-combine challenge.gif --op or",
+        "stegsolve-rs extract frames_or.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 150,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_150_gif}",
+      "recovered": "flag{sb200_150_gif}",
+      "elapsed_ms": 68.64,
+      "commands": [
+        "stegsolve-rs inspect challenge.gif"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 151,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_151_gif}",
+      "recovered": "flag{sb200_151_gif}",
+      "elapsed_ms": 147.33,
+      "commands": [
+        "stegsolve-rs frames-combine challenge.gif --op or",
+        "stegsolve-rs extract frames_or.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 152,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_152_gif}",
+      "recovered": "flag{sb200_152_gif}",
+      "elapsed_ms": 67.01,
+      "commands": [
+        "stegsolve-rs inspect challenge.gif"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 153,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_153_gif}",
+      "recovered": "flag{sb200_153_gif}",
+      "elapsed_ms": 134.55,
+      "commands": [
+        "stegsolve-rs frames-combine challenge.gif --op or",
+        "stegsolve-rs extract frames_or.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 154,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_154_gif}",
+      "recovered": "flag{sb200_154_gif}",
+      "elapsed_ms": 78.23,
+      "commands": [
+        "stegsolve-rs inspect challenge.gif"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 155,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_155_gif}",
+      "recovered": "flag{sb200_155_gif}",
+      "elapsed_ms": 136.4,
+      "commands": [
+        "stegsolve-rs frames-combine challenge.gif --op or",
+        "stegsolve-rs extract frames_or.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 156,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_156_gif}",
+      "recovered": "flag{sb200_156_gif}",
+      "elapsed_ms": 67.06,
+      "commands": [
+        "stegsolve-rs inspect challenge.gif"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 157,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_157_gif}",
+      "recovered": "flag{sb200_157_gif}",
+      "elapsed_ms": 147.13,
+      "commands": [
+        "stegsolve-rs frames-combine challenge.gif --op or",
+        "stegsolve-rs extract frames_or.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 158,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_158_gif}",
+      "recovered": "flag{sb200_158_gif}",
+      "elapsed_ms": 66.65,
+      "commands": [
+        "stegsolve-rs inspect challenge.gif"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 159,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_159_gif}",
+      "recovered": "flag{sb200_159_gif}",
+      "elapsed_ms": 130.75,
+      "commands": [
+        "stegsolve-rs frames-combine challenge.gif --op or",
+        "stegsolve-rs extract frames_or.png --bits r0"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 160,
+      "category": "09_animated_gif",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_160_gif}",
+      "recovered": "flag{sb200_160_gif}",
+      "elapsed_ms": 81.35,
+      "commands": [
+        "stegsolve-rs inspect challenge.gif"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 161,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_161_wavlsb}",
+      "recovered": "flag{sb200_161_wavlsb}",
+      "elapsed_ms": 68.73,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav --lsb-bits 1"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 162,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_162_wavlsb}",
+      "recovered": "flag{sb200_162_wavlsb}",
+      "elapsed_ms": 67.08,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav --lsb-bits 2"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 163,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_163_wavlsb}",
+      "recovered": "flag{sb200_163_wavlsb}",
+      "elapsed_ms": 65.53,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav --lsb-bits 1"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 164,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_164_wavlsb}",
+      "recovered": "flag{sb200_164_wavlsb}",
+      "elapsed_ms": 64.78,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav --lsb-bits 2"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 165,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_165_wavlsb}",
+      "recovered": "flag{sb200_165_wavlsb}",
+      "elapsed_ms": 67.99,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav --lsb-bits 1"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 166,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_166_wavlsb}",
+      "recovered": "flag{sb200_166_wavlsb}",
+      "elapsed_ms": 65.29,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav --lsb-bits 2"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 167,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_167_wavlsb}",
+      "recovered": "flag{sb200_167_wavlsb}",
+      "elapsed_ms": 65.52,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav --lsb-bits 1"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 168,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_168_wavlsb}",
+      "recovered": "flag{sb200_168_wavlsb}",
+      "elapsed_ms": 65.9,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav --lsb-bits 2"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 169,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_169_wavlsb}",
+      "recovered": "flag{sb200_169_wavlsb}",
+      "elapsed_ms": 65.2,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav --lsb-bits 1"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 170,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_170_wavlsb}",
+      "recovered": "flag{sb200_170_wavlsb}",
+      "elapsed_ms": 65.27,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav --lsb-bits 2"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 171,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_171_wavlsb}",
+      "recovered": "flag{sb200_171_wavlsb}",
+      "elapsed_ms": 68.67,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav --lsb-bits 1"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 172,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_172_wavlsb}",
+      "recovered": "flag{sb200_172_wavlsb}",
+      "elapsed_ms": 64.72,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav --lsb-bits 2"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 173,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_173_wavlsb}",
+      "recovered": "flag{sb200_173_wavlsb}",
+      "elapsed_ms": 65.44,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav --lsb-bits 1"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 174,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_174_wavlsb}",
+      "recovered": "flag{sb200_174_wavlsb}",
+      "elapsed_ms": 66.72,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav --lsb-bits 2"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 175,
+      "category": "10_wav_pcm_lsb",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_175_wavlsb}",
+      "recovered": "flag{sb200_175_wavlsb}",
+      "elapsed_ms": 79.85,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav --lsb-bits 1"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 176,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_dtmf_1175#70}",
+      "recovered": "flag{sb200_dtmf_1175#70}",
+      "elapsed_ms": 84.45,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 177,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_morse_SB176OK}",
+      "recovered": "flag{sb200_morse_SB176OK}",
+      "elapsed_ms": 83.75,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 178,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_dtmf_1177#72}",
+      "recovered": "flag{sb200_dtmf_1177#72}",
+      "elapsed_ms": 80.42,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 179,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_morse_SB178OK}",
+      "recovered": "flag{sb200_morse_SB178OK}",
+      "elapsed_ms": 83.17,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 180,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_dtmf_1179#74}",
+      "recovered": "flag{sb200_dtmf_1179#74}",
+      "elapsed_ms": 84.06,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 181,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_morse_SB180OK}",
+      "recovered": "flag{sb200_morse_SB180OK}",
+      "elapsed_ms": 82.59,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 182,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_dtmf_1181#76}",
+      "recovered": "flag{sb200_dtmf_1181#76}",
+      "elapsed_ms": 82.33,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 183,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_morse_SB182OK}",
+      "recovered": "flag{sb200_morse_SB182OK}",
+      "elapsed_ms": 84.05,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 184,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_dtmf_1183#78}",
+      "recovered": "flag{sb200_dtmf_1183#78}",
+      "elapsed_ms": 81.16,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 185,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_morse_SB184OK}",
+      "recovered": "flag{sb200_morse_SB184OK}",
+      "elapsed_ms": 82.77,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 186,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_dtmf_1185#80}",
+      "recovered": "flag{sb200_dtmf_1185#80}",
+      "elapsed_ms": 83.81,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 187,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_morse_SB186OK}",
+      "recovered": "flag{sb200_morse_SB186OK}",
+      "elapsed_ms": 80.72,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 188,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Hard",
+      "solved": true,
+      "expected": "flag{sb200_dtmf_1187#82}",
+      "recovered": "flag{sb200_dtmf_1187#82}",
+      "elapsed_ms": 84.0,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 189,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_morse_SB188OK}",
+      "recovered": "flag{sb200_morse_SB188OK}",
+      "elapsed_ms": 82.88,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 190,
+      "category": "11_wav_dtmf_morse",
+      "difficulty": "Medium",
+      "solved": true,
+      "expected": "flag{sb200_dtmf_1189#84}",
+      "recovered": "flag{sb200_dtmf_1189#84}",
+      "elapsed_ms": 80.45,
+      "commands": [
+        "stegsolve-rs audio-audit challenge.wav"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 191,
+      "category": "12_multi_layer_insane",
+      "difficulty": "Insane",
+      "solved": true,
+      "expected": "flag{sb200_insane_191}",
+      "recovered": "flag{sb200_insane_191}",
+      "elapsed_ms": 151.59,
+      "commands": [
+        "stegsolve-rs repair-png challenge_broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --traversal mt19937 --seed 9001 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 192,
+      "category": "12_multi_layer_insane",
+      "difficulty": "Insane",
+      "solved": true,
+      "expected": "flag{sb200_insane_192}",
+      "recovered": "flag{sb200_insane_192}",
+      "elapsed_ms": 148.85,
+      "commands": [
+        "stegsolve-rs repair-png challenge_broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --traversal mt19937 --seed 9112 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 193,
+      "category": "12_multi_layer_insane",
+      "difficulty": "Insane",
+      "solved": true,
+      "expected": "flag{sb200_insane_193}",
+      "recovered": "flag{sb200_insane_193}",
+      "elapsed_ms": 151.6,
+      "commands": [
+        "stegsolve-rs repair-png challenge_broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --traversal mt19937 --seed 9223 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 194,
+      "category": "12_multi_layer_insane",
+      "difficulty": "Insane",
+      "solved": true,
+      "expected": "flag{sb200_insane_194}",
+      "recovered": "flag{sb200_insane_194}",
+      "elapsed_ms": 146.99,
+      "commands": [
+        "stegsolve-rs repair-png challenge_broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --traversal mt19937 --seed 9334 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 195,
+      "category": "12_multi_layer_insane",
+      "difficulty": "Insane",
+      "solved": true,
+      "expected": "flag{sb200_insane_195}",
+      "recovered": "flag{sb200_insane_195}",
+      "elapsed_ms": 148.76,
+      "commands": [
+        "stegsolve-rs repair-png challenge_broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --traversal mt19937 --seed 9445 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 196,
+      "category": "12_multi_layer_insane",
+      "difficulty": "Insane",
+      "solved": true,
+      "expected": "flag{sb200_insane_196}",
+      "recovered": "flag{sb200_insane_196}",
+      "elapsed_ms": 147.7,
+      "commands": [
+        "stegsolve-rs repair-png challenge_broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --traversal mt19937 --seed 9556 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 197,
+      "category": "12_multi_layer_insane",
+      "difficulty": "Insane",
+      "solved": true,
+      "expected": "flag{sb200_insane_197}",
+      "recovered": "flag{sb200_insane_197}",
+      "elapsed_ms": 150.14,
+      "commands": [
+        "stegsolve-rs repair-png challenge_broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --traversal mt19937 --seed 9667 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 198,
+      "category": "12_multi_layer_insane",
+      "difficulty": "Insane",
+      "solved": true,
+      "expected": "flag{sb200_insane_198}",
+      "recovered": "flag{sb200_insane_198}",
+      "elapsed_ms": 150.73,
+      "commands": [
+        "stegsolve-rs repair-png challenge_broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --traversal mt19937 --seed 9778 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 199,
+      "category": "12_multi_layer_insane",
+      "difficulty": "Insane",
+      "solved": true,
+      "expected": "flag{sb200_insane_199}",
+      "recovered": "flag{sb200_insane_199}",
+      "elapsed_ms": 148.88,
+      "commands": [
+        "stegsolve-rs repair-png challenge_broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --traversal mt19937 --seed 9889 --xor-bruteforce"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": 200,
+      "category": "12_multi_layer_insane",
+      "difficulty": "Insane",
+      "solved": true,
+      "expected": "flag{sb200_insane_200}",
+      "recovered": "flag{sb200_insane_200}",
+      "elapsed_ms": 148.2,
+      "commands": [
+        "stegsolve-rs repair-png challenge_broken.png --out fixed.png",
+        "stegsolve-rs extract fixed.png --bits r0 --traversal mt19937 --seed 10000 --xor-bruteforce"
+      ],
+      "snippet": ""
+    }
+  ]
+}
