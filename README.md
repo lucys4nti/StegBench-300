@@ -19,18 +19,30 @@ A curated **200-challenge CTF steganography & forensics benchmark repository** s
 | 11 | `challenges/11_wav_dtmf_morse` | Mono & stereo `L - R` cancelled DTMF + Morse code audio | 15 | Medium–Hard |
 | 12 | `challenges/12_multi_layer_insane` | Broken PNG `IHDR` CRC -> MT19937 shuffle -> XOR payload chain | 10 | **Insane** |
 
+### Hard-100 Ultimate CTF Expansion (`#201`–`#300`)
+
+| # | Folder | Vector | Count | Difficulty |
+| :---: | :--- | :--- | :---: | :--- |
+| 13 | `hard_100/13_shuffled_idat` | Permuted multi-chunk PNG `IDAT` zlib streams | 15 | Hard |
+| 14 | `hard_100/14_swapped_palette` | Camouflaged/all-black/scrambled `PLTE` indexed PNGs | 15 | Hard |
+| 15 | `hard_100/15_jpeg_forensics` | JPEG `DQT` quantization LSBs, `COM` comments & post-`EOI` zlib | 15 | Hard |
+| 16 | `hard_100/16_prng_xor_stream` | CPython `random.getrandbits(8)` PRNG XOR keystreams | 15 | **Insane** |
+| 17 | `hard_100/17_wu_tsai_pvd` | Wu-Tsai Pixel Value Differencing (PVD) | 10 | Hard |
+| 18 | `hard_100/18_unicode_snow_text` | Unicode Zero-Width (`\u200B`/`\u200C`) & SNOW trailing whitespace | 15 | Hard |
+| 19 | `hard_100/19_ultimate_nightmares` | 4-Layer: Broken `IHDR` CRC + Shuffled `IDAT`s + MT19937 + XOR | 15 | **Ultimate** |
+
 ---
 
-## Reproducing & Solving All 200 Challenges
+## Reproducing & Zero-Hint Blind Benchmarks (**300 / 300 Solved Blind**)
 
 1. Ensure [`stegsolve-rs.exe`](../stegsolve-rs/target/release/stegsolve-rs.exe) is built (`cargo build --release` in `stegsolve-rs/`).
-2. Generate challenges (already pre-generated in `challenges/`):
+2. Run the **200-challenge** zero-hint blind suite (`BLIND_RESULTS.md`):
    ```powershell
-   python scripts/generate_200.py
+   python scripts/solve_blind.py
    ```
-3. Run `stegsolve-rs.exe` across all 200 challenges and regenerate `RESULTS.md`:
+3. Run the **100-challenge Hard/Ultimate** zero-hint blind suite (`HARD_100_RESULTS.md`):
    ```powershell
-   python scripts/solve_all_200.py
+   python scripts/solve_hard_100_blind.py
    ```
 
-See [RESULTS.md](./RESULTS.md) for the live benchmark scorecard, per-category timings, and verified command pipelines, and [SOURCES.md](./SOURCES.md) for external CTF stego challenge archives & reference collections.
+Scorecards: [BLIND_RESULTS.md](./BLIND_RESULTS.md) (`200/200` blind), [HARD_100_RESULTS.md](./HARD_100_RESULTS.md) (`100/100` blind), [RESULTS.md](./RESULTS.md), and external challenge archives in [SOURCES.md](./SOURCES.md).
