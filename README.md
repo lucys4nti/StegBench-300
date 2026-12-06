@@ -35,7 +35,12 @@ A curated **300-challenge CTF steganography & forensics benchmark repository** (
 
 ## Reproducing & Zero-Hint Blind Benchmarks (**300 / 300 Solved Blind**)
 
-1. Ensure [`stegsolve-rs.exe`](../stegsolve-rs/target/release/stegsolve-rs.exe) is built (`cargo build --release` in `stegsolve-rs/`).
+1. Grab the standalone [`stegsolve-rs` release binary](https://github.com/lucys4nti/stegsolve-rs/releases/latest) for your OS (or build from source with `cargo build --release` in [`stegsolve-rs`](https://github.com/lucys4nti/stegsolve-rs)):
+   - **Windows (x64):** [`stegsolve-rs-windows-x86_64.zip`](https://github.com/lucys4nti/stegsolve-rs/releases/download/v0.3.0/stegsolve-rs-windows-x86_64.zip)
+   - **Linux (x64):** [`stegsolve-rs-linux-x86_64.tar.gz`](https://github.com/lucys4nti/stegsolve-rs/releases/download/v0.3.0/stegsolve-rs-linux-x86_64.tar.gz)
+   - **macOS (Apple Silicon `arm64`):** [`stegsolve-rs-macos-arm64.tar.gz`](https://github.com/lucys4nti/stegsolve-rs/releases/download/v0.3.0/stegsolve-rs-macos-arm64.tar.gz)
+   - **macOS (Intel `x86_64`):** [`stegsolve-rs-macos-x86_64.tar.gz`](https://github.com/lucys4nti/stegsolve-rs/releases/download/v0.3.0/stegsolve-rs-macos-x86_64.tar.gz)
+   - Put the binary on `PATH` (or in the repo root / set `STEGSOLVE_BIN=/path/to/stegsolve-rs`).
 2. Run the **200-challenge** zero-hint blind suite (`BLIND_RESULTS.md`):
    ```powershell
    python scripts/solve_blind.py

@@ -1,14 +1,29 @@
 import json
+import os
 import re
 import shutil
 import subprocess
+import sys
 import time
 from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MANIFEST_PATH = ROOT / "manifest.json"
-SOLVER_BIN = Path(r"C:\Users\dawid\Documents\Video AI\stegsolve-rs\target\release\stegsolve-rs.exe")
+
+
+def resolve_solver_bin() -> Path:
+    exe = "stegsolve-rs.exe" if sys.platform == "win32" else "stegsolve-rs"
+    if env := os.environ.get("STEGSOLVE_BIN"):
+        return Path(env)
+    if found := shutil.which(exe):
+        return Path(found)
+    if (ROOT / exe).exists():
+        return ROOT / exe
+    return ROOT.parent / "stegsolve-rs" / "target" / "release" / exe
+
+
+SOLVER_BIN = resolve_solver_bin()
 OUT_JSON = ROOT / "solutions" / "results.json"
 OUT_MD = ROOT / "RESULTS.md"
 
