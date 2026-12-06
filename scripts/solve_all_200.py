@@ -259,7 +259,7 @@ def main():
     }, indent=2), encoding="utf-8")
 
     md = [
-        "# StegBench-200 — Automated `stegsolve-rs` Benchmark Results",
+        "# StegBench-300 (Base 200) — Automated `stegsolve-rs` Benchmark Results",
         "",
         f"- **Solver Binary:** `stegsolve-rs.exe`",
         f"- **Score:** **{passed_count} / {len(results)}** solved",

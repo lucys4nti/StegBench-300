@@ -1,4 +1,4 @@
-# StegBench-200 — Zero-Hint Blind Solve Scorecard
+# StegBench-300 (Base 200) — Zero-Hint Blind Solve Scorecard
 
 - **Rule:** Solver receives ONLY the folder path (`solve_blind.py` never reads `manifest.json` during solving).
 - **Blind Score:** **200 / 200** solved completely blind

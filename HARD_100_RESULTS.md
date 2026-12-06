@@ -1,4 +1,4 @@
-# StegBench Hard-100 — Zero-Hint Blind Ultimate Scorecard
+# StegBench-300 (Hard-100) — Zero-Hint Blind Ultimate Scorecard
 
 - **Rule:** Solver receives ONLY the folder path (`solve_hard_100_blind.py` never reads `hard_100_manifest.json` during solving).
 - **Blind Score:** **100 / 100** solved completely blind

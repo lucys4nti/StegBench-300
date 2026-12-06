@@ -269,7 +269,7 @@ def main():
     }, indent=2), encoding="utf-8")
 
     md = [
-        "# StegBench-200 — Zero-Hint Blind Solve Scorecard",
+        "# StegBench-300 (Base 200) — Zero-Hint Blind Solve Scorecard",
         "",
         "- **Rule:** Solver receives ONLY the folder path (`solve_blind.py` never reads `manifest.json` during solving).",
         f"- **Blind Score:** **{passed} / {len(results)}** solved completely blind",

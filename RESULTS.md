@@ -1,4 +1,4 @@
-# StegBench-200 — Automated `stegsolve-rs` Benchmark Results
+# StegBench-300 (Base 200) — Automated `stegsolve-rs` Benchmark Results
 
 - **Solver Binary:** `stegsolve-rs.exe`
 - **Score:** **200 / 200** solved

@@ -1,8 +1,8 @@
-# StegBench-200 — 200 CTF Steganography Challenges & Solver Suite
+# StegBench-300 — 300 CTF Steganography Challenges & Solver Suite
 
-A curated **200-challenge CTF steganography & forensics benchmark repository** spanning 12 real-world techniques (from basic channel LSBs to corrupted PNG IHDR CRC32 repair, `IDAT` zlib slack, `PLTE` palettes, Hilbert curves, CPython MT19937 shuffles + XOR, multi-frame GIF timing/combiners, WAV PCM LSB/zlib, Goertzel DTMF & Morse over stereo `L - R` cancellation, and multi-layer chained challenges), **100% solved automatically by [`stegsolve-rs`](https://github.com/lucys4nti/stegsolve-rs)**.
+A curated **300-challenge CTF steganography & forensics benchmark repository** (`200` core challenges + `100` Hard/Ultimate challenges) spanning 19 real-world techniques (from basic channel LSBs to corrupted PNG IHDR CRC32 repair, `IDAT` zlib slack, shuffled `IDAT` chunks, `PLTE` palettes, JPEG `DQT`/post-EOI, Hilbert curves, CPython MT19937 shuffles + PRNG XOR streams, Wu-Tsai PVD, zero-width/SNOW text, multi-frame GIF timing/combiners, WAV PCM LSB/zlib, Goertzel DTMF & Morse over stereo `L - R` cancellation, and 4-layer chained challenges), **300/300 solved blind automatically by [`stegsolve-rs`](https://github.com/lucys4nti/stegsolve-rs)**.
 
-## Categories (200 Challenges Total)
+## Core 200 Categories (`#001`–`#200`)
 
 | # | Folder | Vector | Count | Difficulty |
 | :---: | :--- | :--- | :---: | :--- |
